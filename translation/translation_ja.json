@@ -1,0 +1,6356 @@
+[
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g0#L0",
+  "src": "9a409f008f",
+  "ja": "UI設定",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g0#L1",
+  "src": "b051dd714c",
+  "ja": "フォームの説明: ",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g0#L2",
+  "src": "659eba1219",
+  "ja": "毎回表示",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g0#L3",
+  "src": "e7780aa01a",
+  "ja": "初回のみ",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g0#L4",
+  "src": "c3de67ca1d",
+  "ja": "地図の現在地: ",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g0#L5",
+  "src": "e0049a6651",
+  "ja": "オン",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g0#L6",
+  "src": "e3de5ab0ca",
+  "ja": "オフ",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g0#L7",
+  "src": "bffd9230a6",
+  "ja": "ボタン表示: ",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L3",
+  "src": "e4519a10d3",
+  "ja": "それで",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L4",
+  "src": "ee3c06b831",
+  "ja": "お前があのバカどもが話題にしてる救世主か？"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L5",
+  "src": "c0f4cb2bbc",
+  "ja": "さて"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L6",
+  "src": "e76eb779ae",
+  "ja": "それではそれをやりなさい。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L8",
+  "src": "cf0cec0bbe",
+  "ja": "最近じゃ生きてるより死んだ方がマシかもな。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L9",
+  "src": "05436aee4d",
+  "ja": "こいつら全員、延々しゃべり続けて……"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L10",
+  "src": "15726e1a89",
+  "ja": "まあ俺の意見を言わせてもらうと"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L11",
+  "src": "3d8b39105e",
+  "ja": "この世界をこんな風にしてるのは全部あのバカどものせいだよ。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L13",
+  "src": "267ad9e11b",
+  "ja": "この辺りは昔はとても素敵だったものだよ。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L14",
+  "src": "ebf5764991",
+  "ja": "この辺りには昔、人々が暮らしていたものだ！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L15",
+  "src": "6bae3c2f30",
+  "ja": "あの馬鹿どもがほとんどを追い払ってしまった"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L16",
+  "src": "e6e40f3654",
+  "ja": "おかげで善良な人々が世界の終末を待ちわびている状態だ。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L17",
+  "src": "d0308eea2a",
+  "ja": "もし世界が終わるというなら"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L18",
+  "src": "aa5856f33c",
+  "ja": "君はどこへ逃げようというのか？"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L20",
+  "src": "3dcac6ab4a",
+  "ja": "まあ、私の知る限りでは、皆修道院に逃げ込んだようだ。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L21",
+  "src": "d0851811df",
+  "ja": "修道院と呼んでもいいが"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L22",
+  "src": "d030758d32",
+  "ja": "最新の話では、壁よりも瓦礫の方が多いらしい。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L23",
+  "src": "6f8c9a8496",
+  "ja": "そこには救いなどない、これだけは断言できる！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L25",
+  "src": "1410c58f7a",
+  "ja": "さあ続けなさい"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L26",
+  "src": "41de6fe6cf",
+  "ja": "さっさと行きなさい。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L28",
+  "src": "2ff42d3768",
+  "ja": "世界を救うとか何かするべきじゃないの？"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L30",
+  "src": "63874825c5",
+  "ja": "ここのままで結構です、ありがとう。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L32",
+  "src": "895674a736",
+  "ja": "彼らは王が私たちを救うために来たと言った。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L33",
+  "src": "d865f640e1",
+  "ja": "あの連中と彼らの愚かな予言。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L34",
+  "src": "5d08815366",
+  "ja": "彼らは王が獣の中の獣と戦うと言った！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L35",
+  "src": "ce4711b5d8",
+  "ja": "しかし彼らは過ちを犯し、王にそのことを伝えてしまった。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L36",
+  "src": "0c5ea7fc42",
+  "ja": "その結果、今や王は塔に閉じこもっている。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L38",
+  "src": "5dcf9322e7",
+  "ja": "さあ、さっさと行きなさい。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L39",
+  "src": "68f37f09ed",
+  "ja": "あなたと一日中話している暇はないのよ！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L40",
+  "src": "f1c81abd6b",
+  "ja": "急いで世界を救いなさい！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L42",
+  "src": "bf9ecc2a5e",
+  "ja": "私たちの、かわいそうな、死にゆく世界……"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L44",
+  "src": "23b565f661",
+  "ja": "それにペチュニアのそばでその剣を振り回すのはやめてくれ。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L45",
+  "src": "a95a5161de",
+  "ja": "君は私たちの救世主かもしれないが――"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L46",
+  "src": "b895a04f65",
+  "ja": "救世主だって足を叩かれることくらいあるんだぞ！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L48",
+  "src": "60d8605dd9",
+  "ja": "あなたはまだここにいますか？"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L50",
+  "src": "f2c380641f",
+  "ja": "しばらく滞在するなら、手伝ってくれる？"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L51",
+  "src": "52f14ab496",
+  "ja": "筆の扱いは得意？"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L52",
+  "src": "2b78f92643",
+  "ja": "あの古い剣よりは少し大きいけど"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L53",
+  "src": "35a8a52daf",
+  "ja": "きっとずっと軽いはずだよ！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L55",
+  "src": "6c35b2f66e",
+  "ja": "じゃあ本当にあなたは妖精なの？"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L56",
+  "src": "019680e5eb",
+  "ja": "私には妖精には見えません。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L57",
+  "src": "9ee33835c6",
+  "ja": "小さな女の子みたいだわ。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L58",
+  "src": "f7f5922d01",
+  "ja": "大きな剣を持った小さな女の子"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L59",
+  "src": "41b90343ac",
+  "ja": "それでもやっぱり、ただの小さな女の子よ。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L61",
+  "src": "42edae6e04",
+  "ja": "私は妖精たちのことを覚えている。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L62",
+  "src": "6677ff6ca1",
+  "ja": "彼らが姿を変えたことなど、決して覚えていない。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L63",
+  "src": "482cd91e2f",
+  "ja": "それはずっと昔のことだったが"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L64",
+  "src": "2c0743717a",
+  "ja": "姿を変える能力なんて、忘れられるものじゃない！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L66",
+  "src": "ee41effcfd",
+  "ja": "その剣はどこで見つけたの？"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L67",
+  "src": "acb45d065e",
+  "ja": "古そうね。あなたよりずっと古いわ。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L68",
+  "src": "f45b37816c",
+  "ja": "私より古いのかも。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L69",
+  "src": "dfe78db275",
+  "ja": "元に戻した方がいいんじゃない？"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L70",
+  "src": "b3098ec8e7",
+  "ja": "自分で怪我する前に。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L72",
+  "src": "bd4cc9ce0c",
+  "ja": "私のことは心配しないで。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L73",
+  "src": "ac1587db61",
+  "ja": "私は大丈夫だから。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L74",
+  "src": "cecdd74e92",
+  "ja": "私はここでずっと生きてきた。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L75",
+  "src": "7af5859a31",
+  "ja": "そして私が去った時"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L76",
+  "src": "c6fa285cbd",
+  "ja": "私はいなくなる。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L78",
+  "src": "28145114f1",
+  "ja": "そんなに哀れな顔をするな！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L79",
+  "src": "92db553772",
+  "ja": "死は誰にでもやってくる。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L80",
+  "src": "d5d1e81faf",
+  "ja": "早い人もいれば遅い人もいる。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L81",
+  "src": "205cbc8277",
+  "ja": "しかし少なくとも、死は一度しか訪れない。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L82",
+  "src": "a774c31cdb",
+  "ja": "そう願いたい。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L84",
+  "src": "60d8605dd9",
+  "ja": "あなたはまだここにいますか？"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L86",
+  "src": "5dcf9322e7",
+  "ja": "さあ、さっさと行きなさい。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L87",
+  "src": "68f37f09ed",
+  "ja": "あなたと一日中話している暇はないのよ！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L88",
+  "src": "f1c81abd6b",
+  "ja": "急いで世界を救いなさい！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L90",
+  "src": "2ff42d3768",
+  "ja": "世界を救うとか何かするべきじゃないの？"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L92",
+  "src": "1410c58f7a",
+  "ja": "さあ行こう"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L93",
+  "src": "0d81293f53",
+  "ja": "さっさと行け。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L97",
+  "src": "c812b3785c",
+  "ja": "おい！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L98",
+  "src": "b9f77763f0",
+  "ja": "まだこんなところにいるのか？"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L99",
+  "src": "0cfe549ed5",
+  "ja": "殺さなきゃいけない石の巨人がいるんだぞ！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L100",
+  "src": "08fcc2ad7f",
+  "ja": "道に迷ったらただ西へ進み続ければいい。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L101",
+  "src": "233f8f5c7b",
+  "ja": "上へしか進めなくなるまで進み続けて"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L102",
+  "src": "c7c2f5b36d",
+  "ja": "その後は上へ上へと進み続けるんだ！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L103",
+  "src": "d2563da8e9",
+  "ja": "西の山々はかなり標高が高い。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L104",
+  "src": "28272e7d69",
+  "ja": "きっと「上へ上へ」の連続になるはずだ……"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L108",
+  "src": "70f61289db",
+  "ja": "心配しないで、ここは私が全部カバーしてるから。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L109",
+  "src": "9f7fa412c6",
+  "ja": "誰も私の前は通れないよ！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L111",
+  "src": "ddc461de64",
+  "ja": "正直言って、かなり静かだよ。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L112",
+  "src": "0cbe8e1975",
+  "ja": "棒を持った男以外には、誰も見かけてない。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L113",
+  "src": "880cafc754",
+  "ja": "何週間も。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L114",
+  "src": "256653d37e",
+  "ja": "実際、ここはかなり寂しくなるんだ。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L116",
+  "src": "f8ac14fb03",
+  "ja": "雪だるまを作ろうと考えていたんだ。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L117",
+  "src": "441571945f",
+  "ja": "でも雪はあまり積もっていないんだよね。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L119",
+  "src": "ecf43940cf",
+  "ja": "ここは実際かなり安全な場所だと思う。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L120",
+  "src": "3ab4914357",
+  "ja": "時々山の方から奇妙な音が聞こえてくるけど"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L121",
+  "src": "678245ee1f",
+  "ja": "でもかなり遠くで鳴っているようだ。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L123",
+  "src": "8ff779aa48",
+  "ja": "私は怖くない！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L124",
+  "src": "786739f6d1",
+  "ja": "私は剣を持っている！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L125",
+  "src": "d3441c9fdf",
+  "ja": "私が震えているのはただ寒いからだ。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L129",
+  "src": "2bac0dd7e1",
+  "ja": "これは偉大な橋である。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L130",
+  "src": "7c84e95a64",
+  "ja": "何世紀にもわたって存在してきた。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L131",
+  "src": "d2571779af",
+  "ja": "終わりの時まで存在すると言われている！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L135",
+  "src": "b5ee1a6b6a",
+  "ja": "あなたは何をしてしまったのか！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L148",
+  "src": "6b19cb3790",
+  "ja": "やあ、こんにちは！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L149",
+  "src": "6f45c52039",
+  "ja": "東の方へ向かうんですか？"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L150",
+  "src": "07cc4e7bca",
+  "ja": "僕はこの山を越えて、あの巨大な橋を探しに行くところなんだ。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L151",
+  "src": "d3990c8b3b",
+  "ja": "少なくとも、厄介なツタを突破できればの話だけどな！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L153",
+  "src": "3724af6b99",
+  "ja": "私はいわば、この土地の歴史家でしてね。",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L154",
+  "src": "4b34d5021f",
+  "ja": "この地域のことなら何でも知っている！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L156",
+  "src": "04f3dcca13",
+  "ja": "あなたのことは聞いています"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L157",
+  "src": "9785233adf",
+  "ja": "いわゆる夜明けをもたらす者さんですよね？"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L159",
+  "src": "acb2ec8bd8",
+  "ja": "正直に言うと、あなたに会えるとは思っていなかった。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L160",
+  "src": "6af391dbb8",
+  "ja": "あなたは伝説の存在だと思っていた！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L161",
+  "src": "60f353edef",
+  "ja": "今まで伝説に会ったことなんて一度もないんだから……"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L163",
+  "src": "6af322486c",
+  "ja": "私は歴史家なのですよ。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L164",
+  "src": "cd9a2d89c3",
+  "ja": "私は神話や伝説を扱うものではない。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L165",
+  "src": "b92065baae",
+  "ja": "私は歴史を扱っている！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L166",
+  "src": "2772bf58e3",
+  "ja": "ほら、本物のやつだよ。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L167",
+  "src": "f2c80d98a5",
+  "ja": "実際に起こったこと。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L169",
+  "src": "162a1a4a6c",
+  "ja": "とてもわくわくすることですよね。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L171",
+  "src": "e24c701112",
+  "ja": "旅行中にまたお会いするでしょう。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L173",
+  "src": "fba1a0a816",
+  "ja": "あの蔓の尖った部分には気をつけて！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L177",
+  "src": "82801693ee",
+  "ja": "この洞窟はかつて密輸業者に使われていた。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L178",
+  "src": "1e19a2e625",
+  "ja": "それは古く、非常に歴史的に重要である。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L182",
+  "src": "81eab01845",
+  "ja": "そして崩壊しつつある！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L183",
+  "src": "b78ee8edd0",
+  "ja": "逃げろ！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L187",
+  "src": "8827965a17",
+  "ja": "これは古の秘密通路"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L188",
+  "src": "fddb5df48d",
+  "ja": "隠者の王が遥か昔に築いたもの……"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L191",
+  "src": "b961976e87",
+  "ja": "ああ"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L192",
+  "src": "4a912f547e",
+  "ja": "またか……"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L196",
+  "src": "b961976e87",
+  "ja": "ああ"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L197",
+  "src": "6b19cb3790",
+  "ja": "こんにちは！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L199",
+  "src": "64818c5889",
+  "ja": "私は兄を待っている"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L200",
+  "src": "52cf987297",
+  "ja": "それから私たちは修道院へ向かう。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L202",
+  "src": "5b6a8dbf7b",
+  "ja": "私たちはここに留まらない。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L204",
+  "src": "a2633e566d",
+  "ja": "つまりね、幸運を祈ってるよ！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L205",
+  "src": "82dba56333",
+  "ja": "でもこの街には今までたくさんの救世主が現れた。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L206",
+  "src": "452b12b222",
+  "ja": "そしてみんな死んでしまった。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L207",
+  "src": "b5b287a863",
+  "ja": "あるいは隠れているだけ。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L208",
+  "src": "99bf8e9441",
+  "ja": "でもおそらくは死んでるだろう。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L210",
+  "src": "9cc66c2cc3",
+  "ja": "兄はみんな死んだと言っている。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L211",
+  "src": "07981302f4",
+  "ja": "彼は賢い方だ。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L212",
+  "src": "5d6471bc67",
+  "ja": "おそらく彼の言う通りだろう。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L214",
+  "src": "b2a95fa17a",
+  "ja": "彼は物資調達のために山の方へ向かっている。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L215",
+  "src": "a8ff1c7dc7",
+  "ja": "そこには廃村がある。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L216",
+  "src": "d85c87e158",
+  "ja": "そこが私たちの故郷なんだ！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L217",
+  "src": "675ee7b1cf",
+  "ja": "でも私たちはそこを捨てたんだ。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L218",
+  "src": "5fa2f2fe68",
+  "ja": "兄が私たちの持ち物をすべて取りに行っているが"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L219",
+  "src": "624379f0c0",
+  "ja": "私たちもそれらすべてを捨ててしまった。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L221",
+  "src": "3faf4055b9",
+  "ja": "私たちはこの場所を離れる。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L222",
+  "src": "a9702f3ff0",
+  "ja": "私たちは修道院に避難させられるところだ。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L224",
+  "src": "6f45c52039",
+  "ja": "東の方へ向かうのか？"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L225",
+  "src": "3d6db71e27",
+  "ja": "俺たちは戦闘のプロってわけじゃないから"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L226",
+  "src": "238d882856",
+  "ja": "剣を使える人がいてくれると助かるんだけどな。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L227",
+  "src": "f09b910c74",
+  "ja": "この兵士たち以外の人でさ。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L228",
+  "src": "70ed6f4e59",
+  "ja": "あいつらはあんまり信用できないし……"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L230",
+  "src": "2d67c8806c",
+  "ja": "彼はしばらくぶりだね、兄さん。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L231",
+  "src": "b18084436b",
+  "ja": "山の上はひどい寒さだ。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L232",
+  "src": "d01ecd168c",
+  "ja": "彼が無事だといいが。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L233",
+  "src": "6262c14858",
+  "ja": "彼がそこへの道を覚えていてくれるといいのだが。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L235",
+  "src": "f56ba987a0",
+  "ja": "彼が帰り道を覚えているといいのだが。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L237",
+  "src": "6cf4f6d182",
+  "ja": "よし、今度は心配になってきた。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L239",
+  "src": "082ce3811b",
+  "ja": "彼は大丈夫だと思いますか？"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L241",
+  "src": "81b8d514db",
+  "ja": "彼を注意して見ていてください。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L243",
+  "src": "17be224dd1",
+  "ja": "彼に早く家に帰るように伝えなさい。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L247",
+  "src": "de683b8252",
+  "ja": "誰か来たぞ！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L248",
+  "src": "b961976e87",
+  "ja": "ああ……"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L249",
+  "src": "46ad197a22",
+  "ja": "君に助けられるとは思えないけど、そうだろ？"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L250",
+  "src": "b96f565cca",
+  "ja": "よし、この溶岩を越えて助けを呼んできてくれ！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L252",
+  "src": "dfb1992350",
+  "ja": "助けてください！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L253",
+  "src": "d177723449",
+  "ja": "向こう岸までたどり着けたら。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L255",
+  "src": "65d58d8767",
+  "ja": "ちょうどこれらの洞窟を探検しているところだった。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L256",
+  "src": "6117a9f760",
+  "ja": "突然地面が揺れ始めた。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L257",
+  "src": "4e5c7a0d94",
+  "ja": "次の瞬間、私は立ち往生していた！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L259",
+  "src": "7b476110a2",
+  "ja": "他の人たちを見つけたら"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L260",
+  "src": "e17a95655c",
+  "ja": "私を迎えに来るように伝えてください！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L262",
+  "src": "5ef2d4cb24",
+  "ja": "おそらく何らかの種類の船が必要になるだろう。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L263",
+  "src": "c5d8b641ce",
+  "ja": "できれば木製ではないものがいい。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L264",
+  "src": "e71a5dd396",
+  "ja": "石で船を作ると思いますか？"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L268",
+  "src": "ae5cbc4ff5",
+  "ja": "うーん"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L269",
+  "src": "25207d8472",
+  "ja": "もしかしたら。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L270",
+  "src": "286c3dd163",
+  "ja": "うん、そう！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L271",
+  "src": "4714924594",
+  "ja": "ちょっと待って"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L272",
+  "src": "b8b9f1367a",
+  "ja": "違うよ。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L273",
+  "src": "7fa31f5b48",
+  "ja": "いや、それは全然違うよ。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L275",
+  "src": "a8ec2f8138",
+  "ja": "ワァー！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L276",
+  "src": "e087e1b844",
+  "ja": "やれやれ"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L277",
+  "src": "68eadbddd5",
+  "ja": "心臓が止まるところだった！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L278",
+  "src": "2d4436a8d4",
+  "ja": "とにかくあなたは遅れている。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L279",
+  "src": "b0a425e1f0",
+  "ja": "私の計算ではあなたの到着は数日前に予測されていた。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L280",
+  "src": "1e2ae91cbc",
+  "ja": "あなたは夜明けをもたらす者ですよね？"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L281",
+  "src": "953c1e805b",
+  "ja": "私の計算だと、あなたの到着はおよそ",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L282",
+  "src": "ae5cbc4ff5",
+  "ja": "うーん"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L283",
+  "src": "38432ce1fe",
+  "ja": "74.92636時間前です。",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L284",
+  "src": "2829e9da38",
+  "ja": "およそ。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L285",
+  "src": "a3a5bde96f",
+  "ja": "見落としていなければ？"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L286",
+  "src": "ae5cbc4ff5",
+  "ja": "うーん"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L287",
+  "src": "e31899a359",
+  "ja": "うーん……"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L288",
+  "src": "b8b9f1367a",
+  "ja": "ダメだ。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L289",
+  "src": "147d951645",
+  "ja": "遅刻だぞ。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L290",
+  "src": "3bfddbf0a0",
+  "ja": "パートナーと話したいんだろう？"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L291",
+  "src": "2878fede46",
+  "ja": "元パートナーだ。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L292",
+  "src": "2d0d48f37a",
+  "ja": "今は礼拝堂に閉じ込めてある。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L293",
+  "src": "e5dcbb8aa6",
+  "ja": "本人の意思でな。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L294",
+  "src": "e59d3b54f7",
+  "ja": "なかなか大人びた判断だ。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L295",
+  "src": "9ed97de67f",
+  "ja": "ここに隠れているように見えるかもしれないが……"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L296",
+  "src": "5559c2a868",
+  "ja": "でも仕事してるんだ。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L297",
+  "src": "bc0de21a5b",
+  "ja": "とにかくさ"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L298",
+  "src": "f3432bcd2d",
+  "ja": "礼拝堂の鍵が必要だろ？"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L300",
+  "src": "d9450c7314",
+  "ja": "それはこの辺りのどこかにあるに違いない。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L301",
+  "src": "3a0be8aedd",
+  "ja": "もし私がその鍵だったら"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L302",
+  "src": "1c0f85551e",
+  "ja": "私はどこにいるだろうか？"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L304",
+  "src": "8721eb15a0",
+  "ja": "気にしないで。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L305",
+  "src": "4b3c02e873",
+  "ja": "きっとこの辺りのどこかにあるはずです。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L307",
+  "src": "377ddf1a1a",
+  "ja": "まあ、最初は一緒に仕事を始めたんだけどね。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L308",
+  "src": "f450c17e03",
+  "ja": "「世界の終わり」みたいなこの状況の解決策を見つけようとしてた。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L310",
+  "src": "9c95186db4",
+  "ja": "彼らは「神とは次元の間に存在するものだ」という突拍子もない考えを持っていた。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L311",
+  "src": "51ad99b552",
+  "ja": "私も「科学さえあればあらゆる問題を解決できる」という妙な考えを持っていたのかもしれない。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L312",
+  "src": "33825c930f",
+  "ja": "もしかしたら私たちは、それぞれ何かについて間違っていたのかもしれない。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L314",
+  "src": "26f72ceda6",
+  "ja": "私たちは二人とも「夜明けをもたらす者」についての噂を耳にしていた"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L315",
+  "src": "ea018f9949",
+  "ja": "誰もがそうだった。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L316",
+  "src": "1425147551",
+  "ja": "しかし私たちはそれ以前のすべての噂も聞いていた"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L317",
+  "src": "c0c9c51f37",
+  "ja": "そしてそれらもどれも真実ではなかったのだ。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L318",
+  "src": "cd5c0b5218",
+  "ja": "私たちが自分を守ろうとしたことを、誰が責められようか？"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L320",
+  "src": "59a8d76bbf",
+  "ja": "みんなが話題にしているあの予言"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L321",
+  "src": "5bdb345cf2",
+  "ja": "実は石に刻まれたものじゃないんだよ？"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L322",
+  "src": "e4696217be",
+  "ja": "つまりね"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L323",
+  "src": "6c97cc80aa",
+  "ja": "技術的には石に「書かれた」ものではあるんだけど……"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L324",
+  "src": "e4696217be",
+  "ja": "つまりね"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L325",
+  "src": "ae5cbc4ff5",
+  "ja": "うーん"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L326",
+  "src": "326ad8f2b0",
+  "ja": "つまり……"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L327",
+  "src": "63273f9d9a",
+  "ja": "言いたいのは、解釈の余地があるってことさ。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L329",
+  "src": "77f64d86c8",
+  "ja": "つまり「新たな夜明け」ってこと？"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L330",
+  "src": "2a3f410d13",
+  "ja": "それって何にでも解釈できるよね？"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L331",
+  "src": "369084b9af",
+  "ja": "それって良いことなのかな？"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L333",
+  "src": "80801501e2",
+  "ja": "まあ、あんたなら分かってるんだろうけどね。",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L335",
+  "src": "ad1b5e8fac",
+  "ja": "何をやっているか分かっているよね？"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L337",
+  "src": "e6e95fae7a",
+  "ja": "私はここに留まって計算を続けようと思う。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L339",
+  "src": "e79dbb3f3e",
+  "ja": "おそらく礼拝堂に行った方がいいだろう。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L343",
+  "src": "bb4aa6a3b8",
+  "ja": "うわっ！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L344",
+  "src": "19b224491d",
+  "ja": "すごい迫力だったね！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L345",
+  "src": "084c8af143",
+  "ja": "空を飛べたらいいのにな"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L346",
+  "src": "f6d06307db",
+  "ja": "この鎧を着たままじゃ歩くのもやっとだよ。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L348",
+  "src": "71e318c565",
+  "ja": "私は誰にも通してはいけないことになっている。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L349",
+  "src": "d55bdd8128",
+  "ja": "でも隊長だって、小さな女の子なんか気にしないさ。",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L351",
+  "src": "ff1aed16a1",
+  "ja": "こんなに鎧を着込む必要なんてないんだよな。",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L352",
+  "src": "10c6b0e078",
+  "ja": "野生動物の何匹かくらい、怖くないさ！",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L353",
+  "src": "e5f931459d",
+  "ja": "まあ、あの教団の連中はちょっと不気味だけどな。",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L355",
+  "src": "108ec0a6c0",
+  "ja": "そもそも、なんでこの村を守ってるのかわからないよ。",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L356",
+  "src": "8ca0508586",
+  "ja": "残ってるのは年寄りが何人かだけだし。",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L357",
+  "src": "35d0ad8286",
+  "ja": "盗む価値のある物なんて、もう何も残ってない。",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L358",
+  "src": "ed6efb7954",
+  "ja": "……俺が自分で確かめたからな。",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L360",
+  "src": "1ac51258a4",
+  "ja": "隊長に何か言われたら、こっそり通り抜けたって言えばいいよ。",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L361",
+  "src": "35b17db3f5",
+  "ja": "どうせ俺のことは、もう役立たずだと思ってるしな。",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L363",
+  "src": "9b9af966ad",
+  "ja": "現地の野生動物には気をつけて。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L364",
+  "src": "8ef30b47a7",
+  "ja": "それほど危険ではありませんが、少し警戒しています。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L365",
+  "src": "3048bcc7d0",
+  "ja": "ただし、撫でようとはしないでください。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L366",
+  "src": "49bacfc886",
+  "ja": "噛みつきますから。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L370",
+  "src": "edcf33692d",
+  "ja": "お前は誰だ？ どうやってここに入り込んだ！？"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L371",
+  "src": "7b34b4ced2",
+  "ja": "うげっ。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L372",
+  "src": "fee175b7fb",
+  "ja": "あのクソ無能な馬鹿めが。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L373",
+  "src": "05d9910f6c",
+  "ja": "頭の数が余ってりゃ、今頃首を刎ねてやったところだ！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L374",
+  "src": "2a0b0913a2",
+  "ja": "まあ、まあいいか。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L375",
+  "src": "874d63cc0b",
+  "ja": "でもその剣は慎重に扱えよ"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L376",
+  "src": "8af8e7b36a",
+  "ja": "さもないと没収することになるぞ。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L378",
+  "src": "8bd7ef8acd",
+  "ja": "私たちは女王陛下の護衛隊です。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L379",
+  "src": "d342bfdb89",
+  "ja": "この村の住民を東の修道院へ避難させています。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L380",
+  "src": "c9e9549299",
+  "ja": "ぜひ私たちと一緒に来ることを考えてみてはどうでしょう。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L381",
+  "src": "7301cf1bd8",
+  "ja": "動物たちが次第に凶暴化し始めています。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L382",
+  "src": "a32de8565d",
+  "ja": "妙な教団の連中がうろついているようです。",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L383",
+  "src": "c2e808feae",
+  "ja": "たとえその剣の扱いに自信があっても、小さな女の子には危険です。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L385",
+  "src": "e214a908cc",
+  "ja": "私たちは赤外套団です。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L386",
+  "src": "d7de5bc821",
+  "ja": "だから外套が赤いんです。",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L387",
+  "src": "56930a6928",
+  "ja": "私たちは黒外套団に次ぐ順位です。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L388",
+  "src": "37222a2f57",
+  "ja": "そしておそらく王様も。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L389",
+  "src": "71ecae09b4",
+  "ja": "技術的には。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L390",
+  "src": "bfc831423c",
+  "ja": "しかし彼は今動けない状態だ。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L391",
+  "src": "339a001540",
+  "ja": "とにかく私は黒外套団ではないかもしれない"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L392",
+  "src": "896f6fe609",
+  "ja": "しかし私はこの辺りでは責任者なのだ。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L394",
+  "src": "88e07349bd",
+  "ja": "私はこの世界の終わりというものを信じているわけではない。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L395",
+  "src": "7298642fb1",
+  "ja": "しかし私には果たすべき義務がある。これらの人々は無事に避難させられるだろう。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L397",
+  "src": "e1648290b1",
+  "ja": "私はこの辺りでは責任者だ。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L398",
+  "src": "5f6af9878a",
+  "ja": "私の言葉は法律だ。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L399",
+  "src": "1c4cb90365",
+  "ja": "これはすべて計画通りに進んでいくだろう。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L401",
+  "src": "83682ec635",
+  "ja": "私たちと一緒に来るか、それとも自分の道を行くか、どちらかにしなさい。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L402",
+  "src": "23190e5f47",
+  "ja": "どちらにしても、私の気を散らすのはやめろ。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L404",
+  "src": "3d21272fc7",
+  "ja": "私にはしなければならない仕事がある。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L405",
+  "src": "a14d8cc876",
+  "ja": "私に任せて、さっさと行ってください。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L409",
+  "src": "af625f2d8d",
+  "ja": "あ、やあ。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L410",
+  "src": "47e4da2ce9",
+  "ja": "まだ避難してないの？"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L412",
+  "src": "b306895014",
+  "ja": "ご両親とはぐれてしまいましたか？"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L413",
+  "src": "64effa033e",
+  "ja": "もしこの辺りにいないのなら、すでに修道院に着いているでしょう。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L414",
+  "src": "8276df7fd2",
+  "ja": "そこに着くのも私たちが手伝いますから、心配しないでください。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L416",
+  "src": "4e33f93d26",
+  "ja": "それは本物の剣ですか？"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L417",
+  "src": "20412e1d8b",
+  "ja": "死の武器を持っているには少し若すぎませんか？"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L418",
+  "src": "c62be43b7a",
+  "ja": "隊長に見つかるなよ！",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L420",
+  "src": "f6aa8615b4",
+  "ja": "隊長はいい人だ。",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L421",
+  "src": "328e0346e2",
+  "ja": "しかし彼はユーモアのセンスが全くない。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L423",
+  "src": "0437934f8f",
+  "ja": "隊長はなんであんなに不機嫌なんだろうって、時々思うよ。",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L424",
+  "src": "7890cb5b40",
+  "ja": "おそらく彼はすでに黒外套団であるべきだと考えているだけだろう。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L425",
+  "src": "205111d9e8",
+  "ja": "しかし彼はただの赤外套団だ。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L426",
+  "src": "8689a84cd4",
+  "ja": "正直に言えば、彼はおそらく黒外套団であるべきだ。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L427",
+  "src": "0d177bf9f1",
+  "ja": "しかし彼はそうではない。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L429",
+  "src": "7fc674a78d",
+  "ja": "王子は黒外套団部隊の隊長だ。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L430",
+  "src": "5b72f49b11",
+  "ja": "本当に隊長なんてやるべきじゃない人だよ。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L431",
+  "src": "7ff75a4a05",
+  "ja": "ほとんど何をやっても全然ダメなんだ。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L432",
+  "src": "e45bb67ea4",
+  "ja": "兵士としての適性さえ疑わしいくらいだ！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L434",
+  "src": "44ca4a79a4",
+  "ja": "「私がこう言った」なんて誰にも言うなよ"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L435",
+  "src": "7850e0df8d",
+  "ja": "みんな父親のことを罪悪感に思っているけど、黒外套団にするなんて！？"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L436",
+  "src": "2d24d6d313",
+  "ja": "それはやりすぎだ。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L437",
+  "src": "bf97a9e5fc",
+  "ja": "少なくとも、剣を持たせることは許されていないみたいだけど。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L441",
+  "src": "cbb733517e",
+  "ja": "私はベビーシッターではない。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L442",
+  "src": "5ae97ee28b",
+  "ja": "避難しなさい。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L444",
+  "src": "49e456d82e",
+  "ja": "これは今までで最悪の投稿だ。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L446",
+  "src": "74b9e991ff",
+  "ja": "私はこの老人たちのことなど全く気にかけない。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L448",
+  "src": "c62b70489f",
+  "ja": "何か刺してぇ！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L450",
+  "src": "70fbc2aa96",
+  "ja": "何年も訓練を積み",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L451",
+  "src": "9c491c05b0",
+  "ja": "何年も汗を流し",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L452",
+  "src": "0b55aa30f1",
+  "ja": "何年も規律を守ってきたってのに",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L453",
+  "src": "55d966c7cd",
+  "ja": "何も刺せないんじゃ意味がないだろ？",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L455",
+  "src": "5e8f8db8b8",
+  "ja": "早く何か起こるといいのだが。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L457",
+  "src": "3d39cf24b0",
+  "ja": "ここは退屈だ。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L458",
+  "src": "f79292d191",
+  "ja": "この場所はうんざりだ。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L459",
+  "src": "c2847f5bcb",
+  "ja": "退屈して突っ立ってるのは俺の役目じゃない"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L460",
+  "src": "3d32700cda",
+  "ja": "物を刺すのが俺の役目だ！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L464",
+  "src": "0e033ac1a3",
+  "ja": "申し訳ありませんが、あなたのために門を開けることはできません。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L465",
+  "src": "8bba3880ab",
+  "ja": "外は小さな女の子には危険すぎる。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L466",
+  "src": "8a8363f96a",
+  "ja": "自分で開けられると思うなら別だが！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L468",
+  "src": "7b88e9e599",
+  "ja": "剣を持っていても気にしないよ。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L469",
+  "src": "b46672650a",
+  "ja": "それさえ持ち上げることができるの？"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L471",
+  "src": "6935a7c757",
+  "ja": "レバーを試してみるのは大歓迎だよ。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L472",
+  "src": "48440cd32e",
+  "ja": "でもあの剣よりは重いと思うよ。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L473",
+  "src": "f85737fb9b",
+  "ja": "そう、持ち上げることすらできないあの剣だよ。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L477",
+  "src": "3b4bbf69d0",
+  "ja": "オーケー、その飛行はかなり印象的だったね。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L478",
+  "src": "81e394ca9a",
+  "ja": "レベルを突破しちゃったんじゃない？"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L480",
+  "src": "a7595000c5",
+  "ja": "外に何かモンスターはいましたか？"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L481",
+  "src": "07db95d3d3",
+  "ja": "モンスターがいたと聞きました！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L483",
+  "src": "c27a396fc1",
+  "ja": "動物のことはあまり気にしていないよ。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L484",
+  "src": "faa3255c03",
+  "ja": "実際、かなり人慣れしているからね。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L485",
+  "src": "ce38b284df",
+  "ja": "誰かを襲っているわけでもないし。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L486",
+  "src": "8b00bc8d0f",
+  "ja": "モンスターなら？"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L487",
+  "src": "17e48c1ac0",
+  "ja": "それは遠慮しておくよ！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L491",
+  "src": "30e9e15087",
+  "ja": "空を飛ぶトリックはなかなか見事だったね！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L492",
+  "src": "9ee3b046c6",
+  "ja": "剣も飛んでたよね！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L493",
+  "src": "0cc104176c",
+  "ja": "でも今はレバーが動かなくなっちゃった。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L494",
+  "src": "eb5df226ca",
+  "ja": "それに動物たちもみんなおかしくなってるし。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L495",
+  "src": "30b55a11da",
+  "ja": "だから、もしよろしければもう一度門を閉めてもらえないかな……"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L497",
+  "src": "38cbcff7c5",
+  "ja": "彼らがどうしてそんなに興奮しているのかわからない。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L498",
+  "src": "11bc0c65b4",
+  "ja": "外で何か変なものを見た？"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L500",
+  "src": "5662dad71c",
+  "ja": "教団の連中と何か関係があるのかもしれない。",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L501",
+  "src": "be706f3897",
+  "ja": "森の中で奇妙な儀式を行っていると聞いたことがある。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L502",
+  "src": "1fdb7a1908",
+  "ja": "きっとそれと関係があるんだろう。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L505",
+  "src": "5e1e7da787",
+  "ja": "これはすべて少し奇妙に感じられるに違いないということは分かっています。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L506",
+  "src": "4d6d156784",
+  "ja": "つまり、あなたは人間ですか、それとも妖精ですか？"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L507",
+  "src": "9e82ea5424",
+  "ja": "慣れるまで少し時間をかけてください。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L510",
+  "src": "69f8de43f4",
+  "ja": "あなたが予言の中に現れる者だ。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L511",
+  "src": "3cab85f0f1",
+  "ja": "夜明けをもたらす者 が蘇った！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L512",
+  "src": "74b9eeb164",
+  "ja": "あなたは 大いなる獣 を追跡しなければならない。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L513",
+  "src": "2888adb9e7",
+  "ja": "彼らを倒し、その姿を奪い取るのだ。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L514",
+  "src": "24df143f5e",
+  "ja": "予言はこの全てを予見していた。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L515",
+  "src": "a5b2e7b27a",
+  "ja": "あなたは夜通し私たちを導いてくれる！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L516",
+  "src": "4b82a06107",
+  "ja": "あなたは私たち全員を救ってくれる！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L519",
+  "src": "51e6046d39",
+  "ja": "彼女は死んでいる！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L520",
+  "src": "ed5f95d22a",
+  "ja": "予言はやっぱり当たっていた！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L521",
+  "src": "fa8e449d9d",
+  "ja": "今やあなたも蜘蛛に変身できるぞ。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L522",
+  "src": "de068fca13",
+  "ja": "これで山登りも楽になるだろう。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L523",
+  "src": "7ed573d503",
+  "ja": "その山に住む獣は石でできた巨人だと言われている。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L524",
+  "src": "5fc450d338",
+  "ja": "きっとあなたは彼を倒す方法を見つけるはずだ！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L527",
+  "src": "2f53b80b68",
+  "ja": "あなたは巨大なモグラを倒した……"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L528",
+  "src": "91bb266617",
+  "ja": "すごい！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L529",
+  "src": "b6eb7a4338",
+  "ja": "これであなたもモグラみたいに地面を掘り進めることができるよ。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L530",
+  "src": "2a7ad8d729",
+  "ja": "さあここから脱出しよう！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L533",
+  "src": "0e698ac96c",
+  "ja": "あの巨大な岩の塊は破壊不能だと思っていたのに"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L534",
+  "src": "31b849597c",
+  "ja": "君が倒してしまった！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L535",
+  "src": "39e0a37ae2",
+  "ja": "石の巨人を倒したことで、どんな力が得られるんだろう？"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L536",
+  "src": "e9089b2d38",
+  "ja": "実際に試してみるしかないね！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L539",
+  "src": "094228e10b",
+  "ja": "急げ！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L540",
+  "src": "e7acbd8b43",
+  "ja": "こちらの方へ！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L543",
+  "src": "80b4e04836",
+  "ja": "偉大なる方よ！ こちらです！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L546",
+  "src": "218eac4aea",
+  "ja": "あっ、どうも！",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L547",
+  "src": "9065cd8f8f",
+  "ja": "この辺りの看板は私が描いているんです。",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L548",
+  "src": "4d24182fc0",
+  "ja": "お役に立てばうれしいです。",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L549",
+  "src": "f39a125397",
+  "ja": "描くのにずいぶん時間がかかったんですよ！",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L552",
+  "src": "86c77793a2",
+  "ja": "目覚めよ！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L553",
+  "src": "86c77793a2",
+  "ja": "目覚めよ！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L554",
+  "src": "86c77793a2",
+  "ja": "目覚めよ！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L555",
+  "src": "e36f3c5292",
+  "ja": "蘇れ……",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L556",
+  "src": "98e9211c25",
+  "ja": "蘇れ！",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L557",
+  "src": "98e9211c25",
+  "ja": "蘇れ！",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L558",
+  "src": "62a263cbcb",
+  "ja": "夜明けの最初の鳥よ"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L559",
+  "src": "55eb462154",
+  "ja": "夜を越えて我らを導け！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L560",
+  "src": "5cb92449c1",
+  "ja": "目覚めよ！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L561",
+  "src": "5cb92449c1",
+  "ja": "目覚めよ！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L562",
+  "src": "5cb92449c1",
+  "ja": "目覚めよ！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L563",
+  "src": "78a2fcd297",
+  "ja": "ああ……"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L564",
+  "src": "d26fd9a69d",
+  "ja": "あれは小さな女の子ですか？"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L565",
+  "src": "9c24ad1f3d",
+  "ja": "それは小さな女の子ではありません！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L566",
+  "src": "b184a1e63e",
+  "ja": "それが夜明けをもたらす者です！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L567",
+  "src": "ec8e07327f",
+  "ja": "私には小さな女の子に見える。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L568",
+  "src": "7b1901acce",
+  "ja": "まあ……"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L569",
+  "src": "b716d05ccb",
+  "ja": "うーん……"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L570",
+  "src": "3c45dfe5d4",
+  "ja": "彼女がどの姿を選ぶかは問題ではない。",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L571",
+  "src": "a32ed5d9e9",
+  "ja": "彼女は自由に姿を変えることができる！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L572",
+  "src": "84cefc7afd",
+  "ja": "彼女は妖精に変身するの！？"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L573",
+  "src": "04e4987471",
+  "ja": "私はすべての妖精は死んでしまったと思っていた。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L574",
+  "src": "ed095cec10",
+  "ja": "彼女がマジでf……だとは思わないけど"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L575",
+  "src": "05d0a932fd",
+  "ja": "黙れ！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L576",
+  "src": "768fc57181",
+  "ja": "これがあなたが期待していたものですか、アルデロイ？"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L577",
+  "src": "05d0a932fd",
+  "ja": "黙れ！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L578",
+  "src": "a28b6a2b36",
+  "ja": "予言は明白だ。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L579",
+  "src": "2464b65ca3",
+  "ja": "彼女は目覚めた。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L580",
+  "src": "b82eb16005",
+  "ja": "6000年も昼寝したら、お腹が空いてしまうんじゃない？"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L581",
+  "src": "1e153173f9",
+  "ja": "偉大なる御方よ"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L582",
+  "src": "a08a333b3a",
+  "ja": "私たちはあなたの到着に備えて準備してきた。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L583",
+  "src": "486535546a",
+  "ja": "私について来てください。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L586",
+  "src": "c812b3785c",
+  "ja": "やあ！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L587",
+  "src": "59a6cedbf2",
+  "ja": "私のささやかな店へようこそ！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L588",
+  "src": "caa7a7d0ce",
+  "ja": "伝説の英雄が必要とするあらゆるものが揃いますよ。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L591",
+  "src": "9e6674048d",
+  "ja": "ご購入ありがとうございます！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L592",
+  "src": "fe7c7608f1",
+  "ja": "またのお越しをお待ちしております！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L593",
+  "src": "6bd38f907e",
+  "ja": "素敵なお買い物をお楽しみください。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L594",
+  "src": "f11b847f2e",
+  "ja": "素晴らしい選択ですね。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L595",
+  "src": "4b703c6446",
+  "ja": "返金はいたしかねます。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L598",
+  "src": "3122a91b78",
+  "ja": "おいおい、本当に買える余裕ができてから戻ってこいよ！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L599",
+  "src": "ab2e62ca31",
+  "ja": "ここは慈善事業じゃなくてビジネスなんだから！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L600",
+  "src": "f123c41553",
+  "ja": "ただで何でもあげるわけじゃないんだぞ！？"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L601",
+  "src": "bc9291b01f",
+  "ja": "万引き犯は容赦なく起訴されるからな。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L602",
+  "src": "def1db1e1f",
+  "ja": "もっと金が必要だってこと、わかってるだろ……"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L605",
+  "src": "2d79a561a6",
+  "ja": "回復の霊薬",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L606",
+  "src": "4dd4dff0c3",
+  "ja": "あなたに力を与える"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L607",
+  "src": "a0ecad8b02",
+  "ja": "効果は不明"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L611",
+  "src": "688156797f",
+  "ja": "つまりお前が俺たちのヒーローってわけか？"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L612",
+  "src": "6ed1eb5a1c",
+  "ja": "ふーん。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L613",
+  "src": "8235b41dc4",
+  "ja": "俺にはヒーローっぽく見えないけどな。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L614",
+  "src": "5c666b6548",
+  "ja": "はははははは！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L615",
+  "src": "bebff1f7c7",
+  "ja": "剣すらまともに振れないじゃないか！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L617",
+  "src": "5c666b6548",
+  "ja": "はははははは！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L618",
+  "src": "0c8f9dac18",
+  "ja": "あなたはいったい何者になったの？"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L619",
+  "src": "b4b9084f13",
+  "ja": "ひょっとしたら私はあなたに本物のヒーローがどんなものか見せてあげられるかもしれない。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L620",
+  "src": "44e46d2cf0",
+  "ja": "その剣をちょっと見せてくれないか。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L622",
+  "src": "174e1900d4",
+  "ja": "ハァァァァァァン！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L623",
+  "src": "b32b19bc77",
+  "ja": "Hfffffffffft!"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L624",
+  "src": "63b608f0ec",
+  "ja": "ぐあああああああああああっ！",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L626",
+  "src": "6ed1eb5a1c",
+  "ja": "ふーん。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L627",
+  "src": "0ce8188965",
+  "ja": "動かないわね。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L628",
+  "src": "7e7cfaac72",
+  "ja": "きっと手品の一種に違いないわ。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L629",
+  "src": "df6f6b1bbf",
+  "ja": "これはあなたの仕業なの、小さな女の子？"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L630",
+  "src": "cd8eb75859",
+  "ja": "あなたは魔女の類なの？"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L631",
+  "src": "179edcb2d9",
+  "ja": "魔女をどう扱うか、あなたもよく知ってるでしょ？"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L632",
+  "src": "67e0ff25d4",
+  "ja": "言っておくけど、かなり重大な問題が絡んでいるのよ。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L634",
+  "src": "5c666b6548",
+  "ja": "はははははははは！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L635",
+  "src": "2e69072340",
+  "ja": "わかった？ 魔女は火あぶりにするんだよ！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L636",
+  "src": "3c2dce62b9",
+  "ja": "じゃあ、これが何らかの魔法だとすると……"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L638",
+  "src": "adc0551b71",
+  "ja": "あーっ！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L640",
+  "src": "dcf37b19bf",
+  "ja": "これで終わりではない。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L641",
+  "src": "2313db3b10",
+  "ja": "私はあなたを監視し続けるつもりだ。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L642",
+  "src": "4f270bc9a7",
+  "ja": "さあ、このゴミ溜めから出よう。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L645",
+  "src": "7961c35b3e",
+  "ja": "ハァハァハァハァハァハァ！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L649",
+  "src": "d3bffb96fc",
+  "ja": "それが王子です。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L650",
+  "src": "ccbea4d2c7",
+  "ja": "彼については申し訳ない、彼は馬鹿だから。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L652",
+  "src": "525b70676f",
+  "ja": "火あぶりの話は冗談じゃないよ。",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L653",
+  "src": "3f4879c6de",
+  "ja": "もっとも、最後に人前で火あぶりがあったのは、ずいぶん前だけどね。",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L654",
+  "src": "fe919c2050",
+  "ja": "これらのことが起こる前のこと。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L656",
+  "src": "b8a578a88d",
+  "ja": "覚えているよ。もうずっと昔のことだけど。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L657",
+  "src": "665ac04ee2",
+  "ja": "私はまだただの子供だった。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L658",
+  "src": "a058df9788",
+  "ja": "でも彼女もそうだったのだ。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L659",
+  "src": "7b02a5e05e",
+  "ja": "他の子供が生きたまま焼かれるのを見た記憶は、決して忘れられない。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L661",
+  "src": "f0b8b0b3fb",
+  "ja": "あの子はお姫様だったんだ。",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L662",
+  "src": "d8a077c91a",
+  "ja": "そして彼女は実は魔女だったことが判明した。信じられる？"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L663",
+  "src": "142e75a56c",
+  "ja": "王様と王妃様が、自分の娘を火あぶりにしたんだ！",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L664",
+  "src": "e6f649f195",
+  "ja": "その家族がこれほどめちゃくちゃになっているのも不思議じゃない……"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L666",
+  "src": "d55175714e",
+  "ja": "彼女がすべての発端を作ったと言う人もいる。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L668",
+  "src": "564c0db06e",
+  "ja": "さあ、さっさと動いた方がいいよ。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L670",
+  "src": "38836c963e",
+  "ja": "外で幸運を祈る。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L672",
+  "src": "46c5edd197",
+  "ja": "あの馬鹿のことで再びすまないが、とにかく彼の邪魔をしないようにしてくれ。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L676",
+  "src": "e2de32d6e2",
+  "ja": "ああ、古いエレベーターをなんとか動かせるようにしたんだね！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L677",
+  "src": "8cb46bec4f",
+  "ja": "本当に巧妙な設計だよ。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L678",
+  "src": "4c89d065d7",
+  "ja": "でも今度はまた壊れちゃったみたいだね。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L680",
+  "src": "f4d87c8d34",
+  "ja": "私はここ地下で、修道院の下層部の地図作成に取り組んでいるところです。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L681",
+  "src": "054c7a04e8",
+  "ja": "コピーをお渡ししたいところですが、実際のところかなり複雑で分かりにくいものになってしまっています。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L683",
+  "src": "adad134321",
+  "ja": "ここに誰もいないのはちょっと不思議だ。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L684",
+  "src": "edacfff2df",
+  "ja": "隊長に聞いたら、このあたりの村はみんな避難させているそうだ。",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L685",
+  "src": "785a44d24a",
+  "ja": "とても奇妙だ。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L686",
+  "src": "f6fe71c0a9",
+  "ja": "おそらく湿気が多くて陰気な場所だと判断して、移動することにしたのだろう。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L688",
+  "src": "f0a0ef717b",
+  "ja": "そこは私が最後の日々を過ごしたいと思えるような場所ではない。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L690",
+  "src": "7abf6a9a38",
+  "ja": "もちろん、それはただの神話だけどね。すべて大丈夫だから。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L692",
+  "src": "a912958eb8",
+  "ja": "将来の歴史家たちは、私たちの時代の愚かさについて書く時、きっと笑うに違いない。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L694",
+  "src": "4074f0cf09",
+  "ja": "とにかく、あなたはそろそろお帰りになった方がいいでしょう。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L697",
+  "src": "c1062216f7",
+  "ja": "ここで何をしているんだ！？"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L698",
+  "src": "8721eb15a0",
+  "ja": "気にするな。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L699",
+  "src": "115e73a955",
+  "ja": "ちょうどここの東側に、調べてみるべき奇妙な記念碑があるんだ。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L700",
+  "src": "b6150dcc1e",
+  "ja": "点滅していて、変な音も出しているよ。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L701",
+  "src": "7b9c3bd435",
+  "ja": "以前はそんなことしていなかったはずだ。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L702",
+  "src": "7ec953108e",
+  "ja": "そんなに長くそこにあったはずがない。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L703",
+  "src": "33a655a98c",
+  "ja": "私は子供の頃、よくこの辺りでヨット遊びをしていたけど、そんなのはなかった覚えがある。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L704",
+  "src": "035670d5f4",
+  "ja": "どうやってあそこに置かれたんだろう？"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L708",
+  "src": "c2d354d694",
+  "ja": "親愛なる少女よ"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L709",
+  "src": "068fcd7d91",
+  "ja": "あなたは耳元で囁く悪魔たちの言葉に耳を傾けなかったようですね？"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L710",
+  "src": "bd186f8a98",
+  "ja": "愚かな少年たちが森でゲームに興じている。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L711",
+  "src": "6e72731ffe",
+  "ja": "ルールも知らないまま遊んでいる。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L712",
+  "src": "484c3e8516",
+  "ja": "よく彼らの言葉を無視したわね、親愛なる少女よ。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L713",
+  "src": "b9affbcd01",
+  "ja": "あなたにはほとんど人間らしさが芽生えているのが分かります。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L714",
+  "src": "c416bbd7a3",
+  "ja": "それは良いことです。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L715",
+  "src": "f5141de0af",
+  "ja": "ここから東へ進み、私の扉を見つけてください。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L716",
+  "src": "e8e716257e",
+  "ja": "私はあなたに祝福を与えましょう。その扉はあなただけのために開くはずです。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L718",
+  "src": "161c016289",
+  "ja": "ぜひとも、愚か者たちに、あなたが彼らを助けるだろうと信じさせておきなさい。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L719",
+  "src": "609dec0e1f",
+  "ja": "しかし彼らの道を辿ってはならない。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L720",
+  "src": "136301e7fc",
+  "ja": "それはただ死へと続く道なのだから。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L722",
+  "src": "69cff63dc5",
+  "ja": "今すぐ行きなさい。あなたがしなければならないことは分かっているでしょう。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L724",
+  "src": "223fddc5fd",
+  "ja": "誰かが私たちを見ている。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L725",
+  "src": "18c6381083",
+  "ja": "出て行け。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L726",
+  "src": "540942f288",
+  "ja": "急いで。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L728",
+  "src": "d14828e528",
+  "ja": "宮殿に行けばすべてがはっきりするだろう。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L732",
+  "src": "094228e10b",
+  "ja": "急げ！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L733",
+  "src": "1ba431835e",
+  "ja": "衛兵が来るぞ！",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L734",
+  "src": "22bf40bf6c",
+  "ja": "ここから秘密の出口がある。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L735",
+  "src": "4bf46cf162",
+  "ja": "君が行って、僕は彼らを足止めする。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L739",
+  "src": "978ff8cc9e",
+  "ja": "これが秘密のトンネルだと思ったの？"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L740",
+  "src": "c8a4da32a8",
+  "ja": "あなたはなんて愚かな女の子なの！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L741",
+  "src": "fc8291431c",
+  "ja": "父がこの場所を建てたの。隅々まで知っているわ。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L742",
+  "src": "e9b8b5ddf1",
+  "ja": "私から隠れることはできないわ。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L744",
+  "src": "87aa57a604",
+  "ja": "ああ、あなたはここにいたのね。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L745",
+  "src": "bdc919c586",
+  "ja": "よかった。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L746",
+  "src": "c6319f23ca",
+  "ja": "あなたは私の父に会ったことがありますか。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L748",
+  "src": "613c5677fa",
+  "ja": "死んじゃったの!?"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L749",
+  "src": "2e7fce5951",
+  "ja": "でも……"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L750",
+  "src": "d8f62e57c6",
+  "ja": "でも私は何年も彼に会っていないわ。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L751",
+  "src": "b5b3906bb3",
+  "ja": "彼が死んだなんて信じられない……"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L752",
+  "src": "a592ebd85a",
+  "ja": "どうやって？"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L754",
+  "src": "879e556d8a",
+  "ja": "魔女だ。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L755",
+  "src": "dbe4cc9e8e",
+  "ja": "彼女は魔女だ。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L756",
+  "src": "8d9a469ec6",
+  "ja": "魔女！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L757",
+  "src": "5668bf0bbc",
+  "ja": "彼女を拘束しろ！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L761",
+  "src": "5094011bb2",
+  "ja": "陛下、王様はお亡くなりになりました。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L763",
+  "src": "d253802f1d",
+  "ja": "陛下。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L764",
+  "src": "9b0687cba5",
+  "ja": "どうやら何らかの魔法だったようですね……"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L766",
+  "src": "cf93395f2d",
+  "ja": "喜んで、陛下。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L770",
+  "src": "e24ef20aee",
+  "ja": "ここからは私が引き継ぎます、兵士さん。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L771",
+  "src": "379a4ee7fe",
+  "ja": "その女の子と話がしたい。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L773",
+  "src": "77d7a408bd",
+  "ja": "わかった"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L774",
+  "src": "cd5c9dd329",
+  "ja": "よく聞け。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L775",
+  "src": "21af1a540b",
+  "ja": "お前はこの船から降りなければならない。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L776",
+  "src": "d7e27224c9",
+  "ja": "お前が王を殺したのかどうか、私にはわからない。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L777",
+  "src": "57062028e2",
+  "ja": "お前が我々の救世主なのか、それとも大いなる獣の化身なのか、それもわからない。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L778",
+  "src": "7faaa55fd7",
+  "ja": "ただわかっているのは……"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L779",
+  "src": "326ad8f2b0",
+  "ja": "つまり……"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L780",
+  "src": "52d5d3dc3c",
+  "ja": "もはや何もわからなくなっている。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L781",
+  "src": "3043a49822",
+  "ja": "王子は狂気に陥っている。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L782",
+  "src": "f0d1bda876",
+  "ja": "大魔導士は常に狂っていた。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L783",
+  "src": "65907b6e8d",
+  "ja": "そして今は、この男がすべてを操っているという気がしてならない。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L784",
+  "src": "912fe07254",
+  "ja": "ただどう考えればいいのかわからない"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L785",
+  "src": "271c9fbb8f",
+  "ja": "でもあなたがいなくなれば、私たちはみんなずっと安全になると思います！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L787",
+  "src": "0e2e83a3e1",
+  "ja": "行け。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L789",
+  "src": "9b35951540",
+  "ja": "あなたは自由です！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L791",
+  "src": "ae7ef474b6",
+  "ja": "何をぐずぐずしているんだ？",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L793",
+  "src": "9540c488dd",
+  "ja": "デッキに行けば、そこには脱出口がある。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L797",
+  "src": "b4f976aa24",
+  "ja": "ああ、裏切りの甘い味ってやつだな。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L798",
+  "src": "f8dae043d2",
+  "ja": "で、あの臭いは何だ？"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L799",
+  "src": "5529da97c7",
+  "ja": "焦げた匂いがするか？"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L800",
+  "src": "b8b9f1367a",
+  "ja": "いや、しない。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L801",
+  "src": "6f04e8684c",
+  "ja": "俺もだ。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L802",
+  "src": "c524cdf0f6",
+  "ja": "まだだ。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L803",
+  "src": "4da654f76c",
+  "ja": "でももうすぐそうなる。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L804",
+  "src": "26925f90ac",
+  "ja": "さあみんな、魔女を火あぶりにするぞ！",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L806",
+  "src": "0a16ffacb8",
+  "ja": "待って。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L807",
+  "src": "f5aa8fb988",
+  "ja": "メイブル?"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L809",
+  "src": "576c4e1a59",
+  "ja": "それはあり得るのか？"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L811",
+  "src": "d869ef3d0b",
+  "ja": "私はそれを信じない。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L812",
+  "src": "4494907d44",
+  "ja": "それはそうだ。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L813",
+  "src": "215338b7c5",
+  "ja": "それは君だ。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L814",
+  "src": "0450ba0f0a",
+  "ja": "メイブル。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L816",
+  "src": "3d5c1e322c",
+  "ja": "君のことは全く知らなかった。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L817",
+  "src": "1626c21bd6",
+  "ja": "それでも君は僕の人生を地獄に変えた。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L818",
+  "src": "dfb77d0b2c",
+  "ja": "いつも君は特別扱いだった。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L819",
+  "src": "1e3f0a65ff",
+  "ja": "たとえ死んでいてもね。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L820",
+  "src": "75e5a44952",
+  "ja": "少なくとも、よく燃えることはわかったな！",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L822",
+  "src": "259b584b7c",
+  "ja": "衛兵たちよ"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L823",
+  "src": "ae552cee57",
+  "ja": "彼らを連れて行け。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L824",
+  "src": "f0361dea1c",
+  "ja": "火葬用の薪を準備せよ。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L825",
+  "src": "fc3bce31b1",
+  "ja": "二人ともだ。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L829",
+  "src": "9ab61538c0",
+  "ja": "本当にごめんなさい。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L830",
+  "src": "0e68b649ea",
+  "ja": "仕方がなかったのです。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L832",
+  "src": "6eefe3011b",
+  "ja": "本当に申し訳ありませんメイブル。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L834",
+  "src": "1d59aef12a",
+  "ja": "ダメだ！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L835",
+  "src": "73a827f8eb",
+  "ja": "待って！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L836",
+  "src": "c076ac7dce",
+  "ja": "約束したじゃないか！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L840",
+  "src": "8ba83c60b5",
+  "ja": "ここからは私がやります。兵士さん。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L842",
+  "src": "1eaf09add8",
+  "ja": "つまり君はメイブルなのか？"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L843",
+  "src": "49646d7870",
+  "ja": "君が誰であろうと"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L844",
+  "src": "9dd7d9bf1e",
+  "ja": "君が何者であろうと"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L845",
+  "src": "c1ab950c01",
+  "ja": "女王様は君を必要としている。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L846",
+  "src": "679042daf9",
+  "ja": "王子が彼女を牢に閉じ込めてしまった！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L847",
+  "src": "caed627b13",
+  "ja": "彼女が次の薪の山に上げられるのではないかと心配だ。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L848",
+  "src": "690c978c47",
+  "ja": "君はすぐに彼女を見つけ出し、解放しなければならない。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L850",
+  "src": "50a904211c",
+  "ja": "大魔導士が支配権を握った。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L851",
+  "src": "c03ca343a2",
+  "ja": "王子の心は自分自身のものではない。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L853",
+  "src": "a7f725f1b5",
+  "ja": "あなたは王子を救うことができないかもしれない"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L854",
+  "src": "3871772b81",
+  "ja": "しかしあなたは女王を救わなければならない。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L856",
+  "src": "d244e173d3",
+  "ja": "宮殿は変わった。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L857",
+  "src": "26f5dab7cb",
+  "ja": "ここで何か奇妙なことが起きている。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L858",
+  "src": "fa18ab707c",
+  "ja": "気をつけなさい。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L860",
+  "src": "67c938653d",
+  "ja": "この場所はあなたが覚えているような場所ではないと思う。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L861",
+  "src": "126390782e",
+  "ja": "それ以来多くのことが変わった。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L863",
+  "src": "cc42529cdf",
+  "ja": "女王様を救ってください！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L865",
+  "src": "149d7ab31b",
+  "ja": "行け！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L867",
+  "src": "09c05580e8",
+  "ja": "魔導士の術に気をつけろ！",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L870",
+  "src": "ce4f20a5f9",
+  "ja": "つまりお前は奴ら全員を殺したのか。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L871",
+  "src": "bdc919c586",
+  "ja": "よし。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L872",
+  "src": "86d5a562a9",
+  "ja": "お前の力を感じることができる。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L873",
+  "src": "ec5d033807",
+  "ja": "そして俺がお前を殺した時"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L874",
+  "src": "b153972faa",
+  "ja": "その力は俺のものになるのだ！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L877",
+  "src": "317d49c707",
+  "ja": "さて、またここに戻ってきた。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L878",
+  "src": "86d5a562a9",
+  "ja": "君の中にある力を感じることができる。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L879",
+  "src": "030da8a505",
+  "ja": "君は彼ら全員を殺した。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L880",
+  "src": "6de682eda7",
+  "ja": "まただ！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L881",
+  "src": "5f076afca5",
+  "ja": "君は決して学ばないのか？"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L882",
+  "src": "a7570cedf5",
+  "ja": "その教訓を教えてやろう！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L885",
+  "src": "eef144a72f",
+  "ja": "夜明けをもたらす者……"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L886",
+  "src": "163d782df8",
+  "ja": "大いなる獣……"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L887",
+  "src": "fe176e414d",
+  "ja": "獣の中の獣……"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L888",
+  "src": "b84f60a998",
+  "ja": "メイブル……"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L889",
+  "src": "379b862c1a",
+  "ja": "名前を選んでください。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L890",
+  "src": "65be7ff68f",
+  "ja": "必ず墓石に刻んでもらいますからね！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L893",
+  "src": "48bd0b78aa",
+  "ja": "お前はバカだ。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L894",
+  "src": "0a31d5be76",
+  "ja": "お前は何もかも台無しにした。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L895",
+  "src": "b35f73eb65",
+  "ja": "お前は世界を見殺しにした。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L896",
+  "src": "6666decf48",
+  "ja": "せめてお前も世界と共に死ぬようにしてやるのが、俺にできる最低限のことだ。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L899",
+  "src": "f92eed7358",
+  "ja": "君は自分を何かのヒーローだと思ってるのか？"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L900",
+  "src": "6539c0a408",
+  "ja": "彼らは君を何と呼んでいた……"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L901",
+  "src": "413fa457f9",
+  "ja": "夜明けをもたらす者？"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L902",
+  "src": "2596d430e8",
+  "ja": "まあ、暗い夜がやってくるのは間違いないと約束しよう。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L903",
+  "src": "62d154cfcd",
+  "ja": "だが君は、夜明けを見ることはないだろう。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L906",
+  "src": "9dae6c9b13",
+  "ja": "こんなこと、どうでもいいんだよ、わかってる？"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L907",
+  "src": "68800158ea",
+  "ja": "お前は自分が特別だと思ってる。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L908",
+  "src": "e8428f28d3",
+  "ja": "お前は奴らを生かしておいた。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L909",
+  "src": "3e824da28e",
+  "ja": "お前は世界を救った。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L910",
+  "src": "94313bede9",
+  "ja": "でも別のお前が全てを殺した。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L911",
+  "src": "3e867388ec",
+  "ja": "気づかなかったのか？"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L912",
+  "src": "16b613c51d",
+  "ja": "お前は永遠に愚かで世間知らずの少女のままで終わる運命らしい。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L913",
+  "src": "84ba8b23c1",
+  "ja": "少なくとも俺がお前を終わらせるその日まではな。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L917",
+  "src": "2640724b0c",
+  "ja": "あなただわ！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L918",
+  "src": "adb828318b",
+  "ja": "生きていたのね！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L919",
+  "src": "9179a42c35",
+  "ja": "私の小さなお姫様……"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L921",
+  "src": "f38fabe1d1",
+  "ja": "おい、お前！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L922",
+  "src": "3d586ae0b9",
+  "ja": "彼女から離れろ！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L925",
+  "src": "b81faee2b0",
+  "ja": "あなたは私の娘ではない。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L926",
+  "src": "fdd9cad0b4",
+  "ja": "私の小さな娘はとっくに家に帰ってきた。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L930",
+  "src": "e5dac54a28",
+  "ja": "よく来てくれた！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L931",
+  "src": "ceb3558408",
+  "ja": "前回会った後、少し心配していたことは認めざるを得ない。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L932",
+  "src": "aca4d85b37",
+  "ja": "でも君はここにいた。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L933",
+  "src": "f958dcb99b",
+  "ja": "今や君は修道院で家族と再会することができる。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L934",
+  "src": "a451d12a4a",
+  "ja": "きっと彼らは君のことを恋しがっているだろう。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L936",
+  "src": "715a48d2ee",
+  "ja": "王子は先に行ってしまったから"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L937",
+  "src": "d98c748a20",
+  "ja": "もう心配する必要はない"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L939",
+  "src": "fd8a3ace77",
+  "ja": "彼は修道院にいないだろう。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L940",
+  "src": "1713a4b80c",
+  "ja": "修道院には兵士は一人もいないだろう。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L941",
+  "src": "19f6731e05",
+  "ja": "神聖な場所に足を踏み入れることは禁じられている。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L943",
+  "src": "dc44185626",
+  "ja": "それは私が理解している規則ではない。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L944",
+  "src": "4a8da237f5",
+  "ja": "しかしそれは規則である。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L945",
+  "src": "312cb15e3f",
+  "ja": "そしてそれゆえに、従われるべきである。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L947",
+  "src": "815345d829",
+  "ja": "あなたは先に行ってください。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L949",
+  "src": "9a80aabf1e",
+  "ja": "あなたが若くしてそれを成し遂げたと聞いて安心した。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L951",
+  "src": "29b9cddce0",
+  "ja": "お会いできてよかったです。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L952",
+  "src": "50bf4e51b8",
+  "ja": "でも、二度とお会いすることがないことを願っています。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L954",
+  "src": "f4810c454c",
+  "ja": "探している人がそこにいるといいですね。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L958",
+  "src": "e5ca87a55f",
+  "ja": "おや、また別の遅れ組が来た。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L960",
+  "src": "a63bd50ccd",
+  "ja": "私たちはここで立ち往生している。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L961",
+  "src": "8957b04cc9",
+  "ja": "遅れてきた人たちを待っている。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L963",
+  "src": "6abcd1c6b5",
+  "ja": "理論上は「警戒態勢」にあるはずだ。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L964",
+  "src": "fb5b279d49",
+  "ja": "しかし具体的に何を守っているのか？"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L965",
+  "src": "d5eec613f1",
+  "ja": "そして何から守ろうとしているのか？"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L967",
+  "src": "cc3fc60013",
+  "ja": "これはあの愚かな村よりもさらに退屈だ。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L968",
+  "src": "cac7190df3",
+  "ja": "少なくともあの村では、たまにナマケモノがひょっこり現れるという漠然としたスリルがあったんだ。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L970",
+  "src": "9dd6a1d5a6",
+  "ja": "私は訓練された殺し屋だ。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L971",
+  "src": "cf6087e38b",
+  "ja": "俺は物を刺しているべきなんだ！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L972",
+  "src": "7d58bb3e80",
+  "ja": "何もすることなく突っ立っている場合じゃない。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L976",
+  "src": "97e88e850a",
+  "ja": "あら、こんにちは！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L977",
+  "src": "e374928d3d",
+  "ja": "来てくださって嬉しいわ。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L979",
+  "src": "26f5378d34",
+  "ja": "私たちはあなたを避難させようとしていましたが"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L980",
+  "src": "fe4f649898",
+  "ja": "どうやらあなたには私たちの助けが必要なかったようですね。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L981",
+  "src": "781c142986",
+  "ja": "旅の終点まで無事に辿り着かれたこと、おめでとうございます！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L983",
+  "src": "a53c63fa0c",
+  "ja": "私たちは修道院に入ることは許されていない。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L984",
+  "src": "26244b9290",
+  "ja": "ちょっとばかげた規則のように思える。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L986",
+  "src": "09f3026d27",
+  "ja": "つまり、呪いとか何かがあるはずなのに。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L987",
+  "src": "94087b693f",
+  "ja": "でもそれが、どうしてここで寒い中寝なきゃいけないってことになるの？"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L989",
+  "src": "f26d127785",
+  "ja": "とはいえ、不平を言うべきではないだろう。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L990",
+  "src": "ae86ebe726",
+  "ja": "もっとひどい場所にいる可能性もあるのだから。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L994",
+  "src": "9c6525aa61",
+  "ja": "すみませんが、この食べ物はどれもあなたにあげることはできません。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L995",
+  "src": "3e0934a2f4",
+  "ja": "私はそうしたいのですが"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L996",
+  "src": "d9e1fd36b3",
+  "ja": "そうすれば私たちは食べるものが何もなくなってしまいます。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L998",
+  "src": "5972982fd3",
+  "ja": "お腹が空いた。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L999",
+  "src": "3cc114d0bd",
+  "ja": "そしてこの料理は調理するのにすごく時間がかかる。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1001",
+  "src": "620b64c264",
+  "ja": "それはとてもおいしい食べ物ではない。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1002",
+  "src": "48f1d7e21b",
+  "ja": "しかし何もないよりはましだ。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1004",
+  "src": "aa68ae489c",
+  "ja": "これは軍から支給されている。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1005",
+  "src": "21b297e3f0",
+  "ja": "無料の食事！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1006",
+  "src": "230dc134d7",
+  "ja": "これはこの仕事のかなり素晴らしい特典だ。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1007",
+  "src": "f93bb40f50",
+  "ja": "少なくとも、少しでも食欲をそそるものならね。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1011",
+  "src": "b94873b27d",
+  "ja": "おい、俺のドアに何しやがった！？"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1012",
+  "src": "c5e0e2ec92",
+  "ja": "ちょっと礼儀作法を叩き込んでやろうか！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1013",
+  "src": "317d1ec096",
+  "ja": "そのでっかい剣を下ろした後でなら……"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1015",
+  "src": "72a8e94e6a",
+  "ja": "待って、私に会うためだけにここまで上がってきたの？"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1017",
+  "src": "f4556624c7",
+  "ja": "正直に言うと、私はここで死ぬ覚悟をしていた。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1018",
+  "src": "b08f6f00d5",
+  "ja": "私は本当にこの天気に適した服装ではない。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1019",
+  "src": "379aea8cf9",
+  "ja": "どうして凍えていないの？"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1021",
+  "src": "8b17fbeba5",
+  "ja": "道は片付けましたか？"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1022",
+  "src": "1d3b1c12ae",
+  "ja": "私はここで立ち往生したと思った。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1023",
+  "src": "fef0a2d41e",
+  "ja": "この墓場のような場所で。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1025",
+  "src": "2dadfcbc08",
+  "ja": "何かのために私はここに来た。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1026",
+  "src": "13a8671f2e",
+  "ja": "しかしすべてがなくなってしまった。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1027",
+  "src": "ecbbc3e519",
+  "ja": "何も残っていない。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1028",
+  "src": "1fb4cf657d",
+  "ja": "この場所にはもう名前さえない。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1030",
+  "src": "60868d8d8d",
+  "ja": "ここは我が家だった。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1031",
+  "src": "e2f90f3f8c",
+  "ja": "でも今はただの別の場所に過ぎない。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1032",
+  "src": "e81b2466f1",
+  "ja": "もしかしたら故郷とは、愛する人々のことなのかもしれない。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1033",
+  "src": "0fcf04c07a",
+  "ja": "でももう誰も残っていないのだ。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1035",
+  "src": "0a4af4bbf3",
+  "ja": "弟は私を待っているだろうと思う。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1036",
+  "src": "6c0c804b68",
+  "ja": "彼は故郷というものがどんなものだったか忘れてしまった。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1037",
+  "src": "22a6645e2e",
+  "ja": "彼は自分が誰だったか忘れてしまった。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1038",
+  "src": "24c2321e2d",
+  "ja": "しかしそれはおそらく最善のことなのだろう。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1040",
+  "src": "6cbe8853a6",
+  "ja": "彼はもう私の兄でさえないのではないかと時々思う。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1041",
+  "src": "a0fcdfc1bb",
+  "ja": "彼には本当に何も残っていないのかどうかわからない。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1043",
+  "src": "2c5e9b1ceb",
+  "ja": "何も持たずに戻ることはできない。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1045",
+  "src": "268c47a931",
+  "ja": "彼は私のことを本当に信じてくれている。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1046",
+  "src": "8bc99fa7ed",
+  "ja": "しかし彼はいつも強い方だった。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1047",
+  "src": "95c562f3fc",
+  "ja": "勇敢な方だった。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1048",
+  "src": "56fbfca7b6",
+  "ja": "賢い方だった。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1050",
+  "src": "735a314552",
+  "ja": "彼は今は馬鹿だ。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1051",
+  "src": "5350ac75c8",
+  "ja": "彼は私を信じていたので馬鹿だった。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1053",
+  "src": "85fb75ba03",
+  "ja": "何も持たずに帰れるかどうかわからない。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1055",
+  "src": "5ce138bfc6",
+  "ja": "彼は何を考えるだろうか。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1057",
+  "src": "a616c9dc25",
+  "ja": "私は彼に約束した……"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1059",
+  "src": "cc5cf915f3",
+  "ja": "私は彼に戻ってくると約束した。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1061",
+  "src": "0bf4424002",
+  "ja": "道を開けてもらえますか。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1063",
+  "src": "c8af4d797c",
+  "ja": "私は弟のところに戻らなければならない。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1067",
+  "src": "4071b199c7",
+  "ja": "やあ、かわいいお嬢さん！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1068",
+  "src": "361f9cd0db",
+  "ja": "あなたは泳ぎが得意ですか？"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1069",
+  "src": "75e0d74f15",
+  "ja": "私は何日もここで過ごしていて"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1070",
+  "src": "23d312e4c7",
+  "ja": "少し退屈し始めています。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1072",
+  "src": "80f91474cd",
+  "ja": "私の家族は修道院で待っています。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1073",
+  "src": "2e76792b88",
+  "ja": "終わったらそちらに向かいます。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1074",
+  "src": "b0f69a0ef8",
+  "ja": "もしそちらの方向に行くなら、私が無事だと伝えてください！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1076",
+  "src": "d2dc54a48b",
+  "ja": "あそこに私の家があります。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1077",
+  "src": "16fba8cbc0",
+  "ja": "私は水泳はあまり得意ではありませんが"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1078",
+  "src": "57f0e50cb2",
+  "ja": "釣りなら大得意です！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1080",
+  "src": "370097d276",
+  "ja": "魚がたくさん釣れてるよ。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1081",
+  "src": "b3c8141aee",
+  "ja": "でもそれは本当に私が求めているものではない！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1082",
+  "src": "9af0e1d3ca",
+  "ja": "あそこに見えるのは私の家で、中には私たちの持ち物がすべて入っているんだ。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1083",
+  "src": "d47140dd31",
+  "ja": "私たちのすべての思い出がね。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1084",
+  "src": "951c7dc269",
+  "ja": "すべてが。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1085",
+  "src": "1b76d4fc94",
+  "ja": "私は家族に、何か持ち帰ると約束したんだ。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1087",
+  "src": "ba86a4f339",
+  "ja": "娘のおもちゃの一つでもいい。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1088",
+  "src": "d40f706164",
+  "ja": "あるいは私たちの肖像画の一つでもいい。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1090",
+  "src": "9157ad4308",
+  "ja": "おもちゃの問題は"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1091",
+  "src": "8b127dc0c6",
+  "ja": "魚と違って"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1092",
+  "src": "39b2f56ad8",
+  "ja": "噛まれても痛くないところだ。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1093",
+  "src": "abe9ac883f",
+  "ja": "まあ、そのおかげで子供にとっては安全なおもちゃと言えるかもしれないけど……"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1095",
+  "src": "864a8b688a",
+  "ja": "修道院で私の家族について調べてください。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1097",
+  "src": "9a9223c31c",
+  "ja": "彼らが恋しいが、これは私がしなければならないことだ。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1099",
+  "src": "8556dc5219",
+  "ja": "これをしなければならない。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1100",
+  "src": "38ba7718eb",
+  "ja": "彼らと同じくらい私にとっても必要だ。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1102",
+  "src": "9e2af8b722",
+  "ja": "それは私の思い出の場所だ。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1103",
+  "src": "02b18272f1",
+  "ja": "他のものは全て失ってしまった。それも失いたくない。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1107",
+  "src": "95e2b07e12",
+  "ja": "こんにちは！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1108",
+  "src": "7243d3582c",
+  "ja": "さあ、乗り込んでください！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1110",
+  "src": "3327fcf0b8",
+  "ja": "心配しないで、本当は教団の人間じゃないから！",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1111",
+  "src": "6735f37676",
+  "ja": "これは父の古いローブなの。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1113",
+  "src": "402137a226",
+  "ja": "彼はある種の予言を翻訳しようとしている。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1115",
+  "src": "da095d5e24",
+  "ja": "彼は私が年を取ったらそれを翻訳してほしいと思っている。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1117",
+  "src": "84eaeacd24",
+  "ja": "私は家業に専念すべきだと思う。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1119",
+  "src": "6a907e267d",
+  "ja": "ただ私は船を操縦するのが大好きだ。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1121",
+  "src": "6c34162637",
+  "ja": "この辺りにもう一人子供がいて嬉しい。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1123",
+  "src": "99b7bc681d",
+  "ja": "ほとんどの大人でさえ、これらのトンボを怖がる。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1124",
+  "src": "42d034fd9f",
+  "ja": "ただし、挑発しない限りは大丈夫だ。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1126",
+  "src": "1198b2e6d3",
+  "ja": "一方、蜘蛛はというと",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1127",
+  "src": "35079bb9c8",
+  "ja": "ちょっと気難しいところがあるんですよ！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1129",
+  "src": "a975dd955c",
+  "ja": "ここはとても気に入っている。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1131",
+  "src": "af68994a16",
+  "ja": "波の上だと自由な気分だ！",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1133",
+  "src": "6862f63705",
+  "ja": "いつか海に行きたいものだ。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1135",
+  "src": "e74bd02ca9",
+  "ja": "しかし私はその機会を決して得られないだろう。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1137",
+  "src": "bf2d377025",
+  "ja": "父は私に、あのくだらない教団を継がせたがっているの。",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1138",
+  "src": "2e6659568e",
+  "ja": "私はそうしたくない。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1139",
+  "src": "88dc1402ae",
+  "ja": "本当に選択肢はないんだ。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1141",
+  "src": "92699cd013",
+  "ja": "私は水が大好きです。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1143",
+  "src": "523db30929",
+  "ja": "私の父は水が好きではない。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1145",
+  "src": "4677b61006",
+  "ja": "彼はいつも私に勉強するように言う。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1147",
+  "src": "4dd0bfd3fd",
+  "ja": "でも古代言語なんて誰が気にするんだ？"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1149",
+  "src": "15ec7cd20d",
+  "ja": "アルデロイ!「いつもこう言うんだ」"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1150",
+  "src": "de9990c299",
+  "ja": "「頭が濡れているじゃないか！本に戻りなさい！」"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1152",
+  "src": "70f2dab112",
+  "ja": "心配しないで、すぐに着くから。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1154",
+  "src": "b3f788f5f7",
+  "ja": "船酔いしないのはいいことですね。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1156",
+  "src": "bf9db02149",
+  "ja": "落ちないように気をつけなさい。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1158",
+  "src": "82d8f0d67f",
+  "ja": "この船は本当は二人乗りには向いていないが"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1159",
+  "src": "9017819d37",
+  "ja": "誰かと一緒に乗れるのは嬉しいことだね。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1163",
+  "src": "6d24d8170f",
+  "ja": "陛下！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1164",
+  "src": "471532472f",
+  "ja": "再びお元気になられたお姿を拝見できて嬉しいです。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1166",
+  "src": "550f0a3e87",
+  "ja": "宮殿では奇妙なことが起こっている。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1168",
+  "src": "34da8d3aff",
+  "ja": "上の階はいつも幽霊が出るんだ。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1169",
+  "src": "169c1b6d95",
+  "ja": "でも昔の幽霊たちはとても親切だったよ！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1171",
+  "src": "dd067a23f9",
+  "ja": "その大魔導士は、あえて言うなら「風変わりな」改装をいくつか手がけています。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1173",
+  "src": "795a6b1fa2",
+  "ja": "喜んであなたに飲み物をお持ちしましょう。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1174",
+  "src": "88b358ff82",
+  "ja": "でもこの部屋を離れるのは安全かどうかわからない。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1178",
+  "src": "ee43b5d42d",
+  "ja": "あなたに会えてとても幸せです メイブル！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1180",
+  "src": "ff94f7c592",
+  "ja": "ここは間違っている。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1182",
+  "src": "de741f0bdd",
+  "ja": "大魔導士 を停止する必要があります！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1184",
+  "src": "0a9ec637e4",
+  "ja": "彼があなたの父親を狂わせたのだ！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1186",
+  "src": "e08e9b7533",
+  "ja": "あの馬鹿げた魔法法を持ち込んだのは彼だぞ！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1188",
+  "src": "eb1ac2a30b",
+  "ja": "みんなを火あぶりにし始めたのは、あいつだ！",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1190",
+  "src": "3adb67df47",
+  "ja": "彼はあなたの両親を説得して、あなたを火あぶりにしようとした！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1193",
+  "src": "2640724b0c",
+  "ja": "あなただわ！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1194",
+  "src": "d42a421fd7",
+  "ja": "どうやってここまで降りてきたの？"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1195",
+  "src": "a749a38a5a",
+  "ja": "どうでもいいことかもしれない。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1196",
+  "src": "8f86641fe2",
+  "ja": "また会うでしょう。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1197",
+  "src": "3cb6dfc7dc",
+  "ja": "準備して！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1201",
+  "src": "6cad7de35e",
+  "ja": "あなたは強い。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1202",
+  "src": "67f14efce6",
+  "ja": "でも私はもっと強い。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1203",
+  "src": "34047d7b3d",
+  "ja": "また会おう！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1205",
+  "src": "5ad871218b",
+  "ja": "こんなはずじゃなかったのに……"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1206",
+  "src": "fc720b0adc",
+  "ja": "次はお前を捕まえてやる！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1208",
+  "src": "e52814bf0b",
+  "ja": "私はあなたが私に勝ったと思っているのでしょうね？"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1209",
+  "src": "5493aeae05",
+  "ja": "再び会う時まで、待っていなさい……"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1212",
+  "src": "728d440a54",
+  "ja": "古き森",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1213",
+  "src": "60c9a6de6b",
+  "ja": "ヴェロランダル",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1214",
+  "src": "79fae9fbd9",
+  "ja": "アイダス山",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1215",
+  "src": "41ad9bc6ec",
+  "ja": "地下道",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1216",
+  "src": "c6777cafbd",
+  "ja": "イマーメア",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1217",
+  "src": "5181bf1387",
+  "ja": "沈みゆく墓所",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1218",
+  "src": "d1f31c6a6e",
+  "ja": "メネットの修道院",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1219",
+  "src": "37f44b9c71",
+  "ja": "ポルトルーンの塔",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1220",
+  "src": "38fdbd5dac",
+  "ja": "監獄船ゲルダ",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1221",
+  "src": "9ee869d0f0",
+  "ja": "灯籠の棲み処",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1222",
+  "src": "846979cd05",
+  "ja": "サラヴァロスの都",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1223",
+  "src": "3217706e41",
+  "ja": "サラヴァロス宮殿",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1224",
+  "src": "9f9462e189",
+  "ja": "眼の都",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1225",
+  "src": "be7b8eb687",
+  "ja": "失われた島",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1228",
+  "src": "54723a29e3",
+  "ja": "森の女王",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1229",
+  "src": "de0992aae5",
+  "ja": "残響の守護者",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1230",
+  "src": "60329d6503",
+  "ja": "土の王",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1231",
+  "src": "a730274169",
+  "ja": "量子の巡礼者",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1232",
+  "src": "a93310560a",
+  "ja": "隠遁の王",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1233",
+  "src": "0641e947c9",
+  "ja": "黄昏の監視者",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1234",
+  "src": "322ce68a13",
+  "ja": "大魔導士",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1238",
+  "src": "f4c9623d4d",
+  "ja": "衛兵！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1240",
+  "src": "4a3b5bc3a6",
+  "ja": "彼女を撃て！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1242",
+  "src": "2640724b0c",
+  "ja": "お前か！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1243",
+  "src": "d9b4acee22",
+  "ja": "私は……"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1244",
+  "src": "0e481d9e87",
+  "ja": "再びお前に会う日が来るとは思わなかった。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1245",
+  "src": "16dfd29489",
+  "ja": "お前が死ぬところを見たんだ！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1246",
+  "src": "d9b4acee22",
+  "ja": "私は……"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1247",
+  "src": "1ea549da83",
+  "ja": "毎晩それを見ている。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1248",
+  "src": "b88538f71a",
+  "ja": "何度も何度も……"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1249",
+  "src": "4f27f91420",
+  "ja": "お前は私に災いをもたらす存在だ！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1250",
+  "src": "7e0024a951",
+  "ja": "お前は私を殺しに来た獣か？"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1251",
+  "src": "b2f9e76d78",
+  "ja": "私はお前に私の最期を決めさせたりはしない！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1252",
+  "src": "bbbcc816e5",
+  "ja": "もう一度、お前が死ぬところを見せてやる！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1254",
+  "src": "f9e1f50323",
+  "ja": "それだけなのか！？"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1255",
+  "src": "7ea4cb2b49",
+  "ja": "お前だけじゃないぞ、魔法に手を出しているのは。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1256",
+  "src": "2c3ac6baa0",
+  "ja": "さあ、決着をつけよう！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1259",
+  "src": "ca425f6fb2",
+  "ja": "あなたが私の予想していた人物ではないわ。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1260",
+  "src": "5f07bf6181",
+  "ja": "これは間違っている……"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1261",
+  "src": "91c8294c22",
+  "ja": "この現実は間違っている。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1262",
+  "src": "15db3cb510",
+  "ja": "ごめんなさい"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1263",
+  "src": "6b6eab1041",
+  "ja": "でも私は物事を正さなければならないの。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1264",
+  "src": "93a0cc8384",
+  "ja": "あなたをこの世界から排除しなければならない……"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1268",
+  "src": "bed6761f9e",
+  "ja": "じゃあ、森の老女王を殺してないんだな？"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1269",
+  "src": "f67cb36817",
+  "ja": "それに、古い井戸番の鍵も見つけたのか？"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1270",
+  "src": "7a4215eb5b",
+  "ja": "思ったより頭がいいじゃないか！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1272",
+  "src": "0fddae33e0",
+  "ja": "また会えて嬉しいよ。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1273",
+  "src": "0448639335",
+  "ja": "君はちゃんと正しいことをしているよ。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1274",
+  "src": "633bb59629",
+  "ja": "みんなが死んでしまったら、救う価値のあるものは何もないじゃないか！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1276",
+  "src": "e5dac54a28",
+  "ja": "よくやった！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1277",
+  "src": "72b86e28f8",
+  "ja": "その調子で頑張って。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1278",
+  "src": "7ad8d85d78",
+  "ja": "すぐに家に着きますよ！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1280",
+  "src": "2d932b620f",
+  "ja": "この場所は何かがおかしい。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1281",
+  "src": "02f9d8df61",
+  "ja": "誰かが何か企んでいる。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1282",
+  "src": "aa9822ea49",
+  "ja": "足元に気をつけなさい。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1283",
+  "src": "9c2d38d290",
+  "ja": "自分と同じような放浪者には用心しなさい。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1285",
+  "src": "33ae55a6d1",
+  "ja": "あなたはここにいます！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1286",
+  "src": "debaee1d7b",
+  "ja": "しかし残念ながら、もう遅すぎるようです。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1290",
+  "src": "3169296ae8",
+  "ja": "私はあなたを知っている。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1291",
+  "src": "35051ff88f",
+  "ja": "私はあなたが誰であるかを知っている。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1292",
+  "src": "a89b8e4084",
+  "ja": "私はあなたが何であるかを知っている。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1294",
+  "src": "b07bae8041",
+  "ja": "自分が何をしているのか、本当に理解しているのか？"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1295",
+  "src": "2a94a6edb4",
+  "ja": "本当に自分が世界を救っていると思っているのか？"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1296",
+  "src": "06623cfdcd",
+  "ja": "もし本当に世界を救っているというなら……"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1297",
+  "src": "5f237cb9ee",
+  "ja": "それなのに、なぜ全てを破壊しているんだ？"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1299",
+  "src": "81e2cdb734",
+  "ja": "例えば……"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1300",
+  "src": "b0a3e70d04",
+  "ja": "世界を救おうとする代わりに……"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1301",
+  "src": "43177f737a",
+  "ja": "ただ破壊しないようにしてみる……"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1303",
+  "src": "3d2e4cf19a",
+  "ja": "知ってるだろ？ 古い文献を調べてるのは、あの愚かな教団の連中だけじゃない。",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1304",
+  "src": "9d2c15e099",
+  "ja": "僕は予言を知っている。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1305",
+  "src": "e1661f31b1",
+  "ja": "そして彼らが間違っていることも知っている。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1307",
+  "src": "aa0adb9d83",
+  "ja": "その言葉は古く"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1308",
+  "src": "41e6cc9bc9",
+  "ja": "言葉は時とともにその意味を失ってしまうものだ。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1309",
+  "src": "f046346b13",
+  "ja": "もしかしたら、これは善と悪の戦いではないのかもしれない。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1310",
+  "src": "7b7dfeeab6",
+  "ja": "もしかしたら、これは世界の終わりを描いた物語でもないのかもしれない。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1312",
+  "src": "413fa457f9",
+  "ja": "夜明けをもたらす者？"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1313",
+  "src": "7f17cf5c89",
+  "ja": "ふん！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1314",
+  "src": "53af1fecb9",
+  "ja": "獣の中の獣!?"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1315",
+  "src": "499b56f1fa",
+  "ja": "笑わせるなよ。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1316",
+  "src": "c988600af4",
+  "ja": "どっちも同じことじゃないか！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1318",
+  "src": "60676184f1",
+  "ja": "夜明けは夜の後にやってくる。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1319",
+  "src": "8ded6d8897",
+  "ja": "昼を飲み込む獣。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1320",
+  "src": "1569660768",
+  "ja": "そういうのを聞いて、あなたはこれがすべてうまく終わるように聞こえる？"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1322",
+  "src": "747ad4d976",
+  "ja": "あなたを止めるために私にできることは何もないことはわかっています。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1324",
+  "src": "ea6964fc00",
+  "ja": "なぜこれを止めようと努力するのか。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1326",
+  "src": "ea0d10d683",
+  "ja": "もしそれが石に刻まれているなら、私たちに物事を変えるために何ができるだろうか？"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1328",
+  "src": "7253ae8ba6",
+  "ja": "もしかしたら別の世界でなら……"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1332",
+  "src": "74351bf632",
+  "ja": "ここで何をしている？",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1334",
+  "src": "ffa38d1c25",
+  "ja": "宮殿にいるべきではないのですか？"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1336",
+  "src": "90487f258d",
+  "ja": "彼らはそこであなたを待っているでしょう。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1338",
+  "src": "09fee7d634",
+  "ja": "ご両親は心配で気が気でないでしょう！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1342",
+  "src": "3d3cdb7680",
+  "ja": "メイブル！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1343",
+  "src": "8ce73ed1d6",
+  "ja": "ここで会えるかと思ったよ。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1344",
+  "src": "538dd7a898",
+  "ja": "どうしてこんなに奥深くまで森に入ってきたんだい？"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1345",
+  "src": "f0308d9a5d",
+  "ja": "お母さんが心配するじゃないか！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1346",
+  "src": "873493fe48",
+  "ja": "まあ、それはお母さんのせいだけどね。おとぎ話で頭をいっぱいにさせて……"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1347",
+  "src": "5efbdb017a",
+  "ja": "さあ、家に帰ろう。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1348",
+  "src": "851936a4da",
+  "ja": "近道を知っているんだ。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1350",
+  "src": "80e59cf880",
+  "ja": "私たちは森を支配しているわけではない。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1351",
+  "src": "f8177c34e7",
+  "ja": "あなたは正当にあなたのものであるものを相続するだろう"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1352",
+  "src": "77c3a94a39",
+  "ja": "しかしこの場所は別だ。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1353",
+  "src": "86b60892c8",
+  "ja": "この場所には独自の女王がいる。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1355",
+  "src": "a26616d4e4",
+  "ja": "この剣は何世紀にもわたってここに存在している。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1356",
+  "src": "3b752ac7d4",
+  "ja": "それは各王家の最後の血筋の魂の一部を用いて鍛えられたものだ。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1357",
+  "src": "989c38707a",
+  "ja": "森の女王の家系、土の王の家系、そして我々の家系も。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1358",
+  "src": "3c9ce3bd0c",
+  "ja": "少なくとも、私が少年時代に聞かされたのは、そんな伝承だった。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1360",
+  "src": "6b34cb8b9e",
+  "ja": "間違っているように思えるかもしれないけれど"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1361",
+  "src": "513def4808",
+  "ja": "でもあなたは隠さなければならない。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1362",
+  "src": "302ce08cdb",
+  "ja": "女の子が魔法を使うことは禁じられているの。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1363",
+  "src": "19aa156c4a",
+  "ja": "あなたの力は自然なものよ、ちょうどあなたのお母様と同じように。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1364",
+  "src": "26c05b2bb2",
+  "ja": "ただ重要なのは、誰もそれを知らないということ。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1365",
+  "src": "1fda4fc9ed",
+  "ja": "あなたを失いたくないから。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1366",
+  "src": "27ad45d901",
+  "ja": "王様でさえ、法律を破ることは許されないのよ。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1368",
+  "src": "96aca066e9",
+  "ja": "ここで過ごす時間が大好きだ。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1369",
+  "src": "1e6b65809f",
+  "ja": "とても静かで自由だ。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1370",
+  "src": "b98d3614bf",
+  "ja": "私たちの世界は時に息苦しく感じることがある。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1371",
+  "src": "22fa69e07f",
+  "ja": "窒息しそうなほど……"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1372",
+  "src": "6f01e5e8c8",
+  "ja": "ああ、妖精のように自由に空を飛べたら、どんなに素晴らしいだろう！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1374",
+  "src": "d4299699e4",
+  "ja": "これらはただの物語ではないのですよ。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1375",
+  "src": "e2873f18ff",
+  "ja": "最後の妖精たちが、蜘蛛の女王の命を受けてこの森を守っています。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1376",
+  "src": "20e7407560",
+  "ja": "彼らの生命力こそが、世界をつなぎ留める接着剤なのです。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1377",
+  "src": "99ed52ea57",
+  "ja": "彼らの鼓動する心臓は、大地を駆け巡る魔法そのもの。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1378",
+  "src": "f82303bff8",
+  "ja": "この世界を歩くあらゆる生き物を通して。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1379",
+  "src": "b41a9d5ef3",
+  "ja": "感じられますか？"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1380",
+  "src": "b5724af7b4",
+  "ja": "その魔法を？"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1381",
+  "src": "092734733b",
+  "ja": "その鼓動を感じていただけますか？"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1383",
+  "src": "381a9cba69",
+  "ja": "彼らがやって来る！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1384",
+  "src": "067c3008e8",
+  "ja": "あなたを守ることはできない。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1385",
+  "src": "592fe73e4c",
+  "ja": "あなたは逃げなければならない！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1387",
+  "src": "bd8ba80569",
+  "ja": "あなたはどこにも行かないでしょう、お嬢さん。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1391",
+  "src": "7a28328aea",
+  "ja": "人間フォーム ロック解除済み"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1393",
+  "src": "56face8d36",
+  "ja": "ここに眠る#メイブル姫。#永遠に私たちの心に#そして私たちの記憶に"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1395",
+  "src": "48665993ce",
+  "ja": "終わり"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1399",
+  "src": "32a99e8006",
+  "ja": "あなたがどれほど恋しいかを言葉にすることはできない。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1400",
+  "src": "015f7e3f0d",
+  "ja": "あなたが家に帰ってくれたらいいのに。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1401",
+  "src": "832f1e695d",
+  "ja": "時計の針を戻せたらなあ……。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1403",
+  "src": "2c69e4f2cb",
+  "ja": "過去は変えられない"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1404",
+  "src": "4c81938659",
+  "ja": "でももしかしたら、どこか別の場所では違う結末があったかもしれない。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1405",
+  "src": "92ef16a641",
+  "ja": "せめてあなたの魂が、どこかで安らかに過ごしていますように……"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1409",
+  "src": "ed80c13998",
+  "ja": "私の兄を見つけてくれてありがとう。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1411",
+  "src": "59acf7193b",
+  "ja": "それにドアを壊してくれてありがとう！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1412",
+  "src": "3dd53fc040",
+  "ja": "私はそこで自分を見失っていたかもしれない。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1413",
+  "src": "2fa980482a",
+  "ja": "あの場所には物を失わせる何かがあるんだよ……"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1415",
+  "src": "8fe67e6edf",
+  "ja": "来世では平和を見つけられることを願っています。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1417",
+  "src": "9f181e085c",
+  "ja": "今は安心していい。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1421",
+  "src": "ba30f20686",
+  "ja": "あの家からは何も持ち出しませんでした。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1422",
+  "src": "08f9a044a3",
+  "ja": "でも今は家族を取り戻したので、新しい思い出を作ることができます。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1423",
+  "src": "c98f5a2b82",
+  "ja": "彼らを見つけてくれてありがとうございます。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1427",
+  "src": "9849ad3953",
+  "ja": "あなたの旅のお手伝いをできたことは光栄でした、陛下。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1428",
+  "src": "480b707ab6",
+  "ja": "きっとまたお会いするでしょう。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1429",
+  "src": "d9412c400b",
+  "ja": "歴史は繰り返すものだ。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1433",
+  "src": "3f4398b8a4",
+  "ja": "あなたが自ら選んだ道は"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1434",
+  "src": "18fabdce4c",
+  "ja": "すべてあなた自身の選択だった。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1435",
+  "src": "5985905173",
+  "ja": "そして今、私たちはこの終わりの後に立っている。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1436",
+  "src": "e7dde8c7a1",
+  "ja": "どうかあなた自身と和解できる道を見つけられますように。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1440",
+  "src": "9e7f6c5701",
+  "ja": "物事が違っていたらよかったのにと思う。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1441",
+  "src": "9ab61538c0",
+  "ja": "本当にごめんなさい。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1443",
+  "src": "04c3770a99",
+  "ja": "私がしたことのすべてを経ても、あなたは私を救ってくれた。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1444",
+  "src": "c295dc790a",
+  "ja": "そしてもしかしたら、あなたは世界まで救ってくれたのかもしれない！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1445",
+  "src": "4b48f5e82f",
+  "ja": "夜は世界を飲み込んだけれど"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1446",
+  "src": "6229ae498b",
+  "ja": "それでも私は、夜明けの光が地平線から顔をのぞかせるのが見える。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1450",
+  "src": "2b4864095e",
+  "ja": "当時私はあなたが誰なのか気づいていなかった。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1451",
+  "src": "eafbcb10ac",
+  "ja": "少し調子が外れていてすみません。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1452",
+  "src": "bccd77f1cd",
+  "ja": "私は義務を果たす人間だ。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1453",
+  "src": "fa13872379",
+  "ja": "自分の義務があなたにあるとは知らなかった。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1455",
+  "src": "f41db05c27",
+  "ja": "あなたが最後までたどり着くのに一役買えたことを嬉しく思う。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1456",
+  "src": "c9f3d6cb18",
+  "ja": "自分が何を危険にさらしているのか、私は知らなかったのだと思う。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1457",
+  "src": "9c4d7ecc79",
+  "ja": "でも私はまた同じことをするだろう。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1461",
+  "src": "238e5c8e9e",
+  "ja": "あんなに冷酷な態度を取ってしまって、本当にごめんなさい。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1462",
+  "src": "c577985b6b",
+  "ja": "まるであなたのことを一生背負い続けてきたような気分だった。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1463",
+  "src": "211fa5ff2c",
+  "ja": "まるでみんなのあなたに対する記憶に応えなければならないような気がして"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1464",
+  "src": "ad726c867c",
+  "ja": "実際に会ったこともないのに。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1465",
+  "src": "cb4af210f4",
+  "ja": "きっともし"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1466",
+  "src": "991a1850e6",
+  "ja": "あなたに会っていたら"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1467",
+  "src": "6049c332ab",
+  "ja": "どんなに頑張ってもあなたには到底及ばないってわかっていただろう。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1469",
+  "src": "3c00883590",
+  "ja": "少し頭に血が上った。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1470",
+  "src": "a356d28360",
+  "ja": "あなたが私にそれを再び見つけさせてくれた。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1471",
+  "src": "2fb57554a1",
+  "ja": "それが遅すぎなかったことを願うだけだ。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1472",
+  "src": "6cf8b51591",
+  "ja": "少なくとも、もう一度やり直せることを願っている。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1476",
+  "src": "5b03e389cc",
+  "ja": "そこで止まりなさい。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1478",
+  "src": "c6418eae8e",
+  "ja": "もう一歩も動くな。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1480",
+  "src": "301636f236",
+  "ja": "その剣には触れるな。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1482",
+  "src": "0a01955693",
+  "ja": "止まれと言った！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1484",
+  "src": "c029a1dff3",
+  "ja": "私は森の守護者だ。すぐに立ち去るように命じる！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1486",
+  "src": "da4bb8a758",
+  "ja": "この件は断念せよ！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1488",
+  "src": "695ff94b9d",
+  "ja": "止まれ！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1490",
+  "src": "87c2d56fa8",
+  "ja": "NO！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1491",
+  "src": "6667f12a70",
+  "ja": "まさか……"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1492",
+  "src": "cc0f4b1044",
+  "ja": "どうやって……"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1493",
+  "src": "c71f447d1e",
+  "ja": "あなたは誰？"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1495",
+  "src": "87c2d56fa8",
+  "ja": "NO！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1496",
+  "src": "cc0f4b1044",
+  "ja": "どうやって……"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1497",
+  "src": "5960bdac0e",
+  "ja": "自分が何をしたのかわかっているのか？"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1498",
+  "src": "0dc813d2b9",
+  "ja": "その剣は本来あるべき場所に戻す。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1502",
+  "src": "c88fbdf28d",
+  "ja": "私のパパを見た？"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1503",
+  "src": "56bc8305f1",
+  "ja": "彼は私のおもちゃを取りに戻ってきた。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1504",
+  "src": "5eb8c6af15",
+  "ja": "でも私はただパパが欲しいだけなのに。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1506",
+  "src": "9f815787ac",
+  "ja": "ここには悪い男たちがいた。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1508",
+  "src": "5d3aea6e84",
+  "ja": "これは安全になるように作られたものだった。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1510",
+  "src": "e969f80605",
+  "ja": "私たちは皆ただ走っただけで、他の人たちがどこへ走ったのかは分からない。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1512",
+  "src": "42c2ce2b25",
+  "ja": "他の人たちがどこにいるのかわからない。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1513",
+  "src": "14b9506959",
+  "ja": "まるで彼らがすぐここにいるかのようだ。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1514",
+  "src": "ab3541ed34",
+  "ja": "どこかにいるのだろう。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1515",
+  "src": "5a429e7695",
+  "ja": "でもどこにも彼らを見ることができない。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1518",
+  "src": "5c666b6548",
+  "ja": "ハァハァハァハァハァ！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1521",
+  "src": "ddb5751fff",
+  "ja": "私はこの古代の洞窟の地図を作成しているところです。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1522",
+  "src": "3d080817ae",
+  "ja": "こちらに"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1523",
+  "src": "69207e88f1",
+  "ja": "まだ完成していませんが、コピーをお持ちいただいても構いません。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1526",
+  "src": "da6772c15e",
+  "ja": "この場所を探索するのは難しい。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1527",
+  "src": "b2cfafdba8",
+  "ja": "崩れかけているし"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1528",
+  "src": "c6282b2746",
+  "ja": "かなり湿気もある。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1529",
+  "src": "9b14858b5d",
+  "ja": "地図を持っていくと道に迷わないのに役立つかもしれない。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1532",
+  "src": "cf07cb95b2",
+  "ja": "ああ！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1533",
+  "src": "0cf13bdc0b",
+  "ja": "私が船に密航した唯一の人物ではないと知り、嬉しい！"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1534",
+  "src": "1bdbd68666",
+  "ja": "さあ、これを受け取りなさい。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1535",
+  "src": "4316ab0675",
+  "ja": "私よりもずっと役に立つだろう。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1538",
+  "src": "b643deec0c",
+  "ja": "ここは不思議な場所だ。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1539",
+  "src": "0c39601ea3",
+  "ja": "道に迷いやすい。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g1#L1540",
+  "src": "a4c61e0763",
+  "ja": "道を見つけるのに役立つようにこれを取りなさい。"
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g2#L5",
+  "src": "b706697213",
+  "ja": "飛んでいる間に上を押すと#もっと高く飛べる！",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g2#L7",
+  "src": "88ff1c6e76",
+  "ja": "魔力が尽きるまで飛べる。#着地すると回復する。",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g2#L11",
+  "src": "6be4b3e2be",
+  "ja": "上を#押し続けろ！",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g2#L13",
+  "src": "944dd5ce1c",
+  "ja": "イマーメアの#村",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g2#L15",
+  "src": "ab30e72068",
+  "ja": "ようこそイマーメアへ",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g2#L17",
+  "src": "38ed39482d",
+  "ja": "山道",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g2#L19",
+  "src": "b60aed814d",
+  "ja": "森の中へ",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g2#L21",
+  "src": "8340a28085",
+  "ja": "ヴェロランダルの#村",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g2#L23",
+  "src": "38ed39482d",
+  "ja": "山道",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g2#L25",
+  "src": "0a65ab7c82",
+  "ja": "上を押し続けろ！",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g2#L27",
+  "src": "7df11d0fdb",
+  "ja": "注意#地盤が不安定",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g2#L29",
+  "src": "ef46cce2db",
+  "ja": "注意#高低差あり",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g2#L31",
+  "src": "8751dfcb10",
+  "ja": "関係者以外立入禁止",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g2#L33",
+  "src": "713f50aaf4",
+  "ja": "コントローラー推奨",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g2#L38",
+  "src": "9279efee88",
+  "ja": "いずれかのキーを押してください",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g2#L40",
+  "src": "8ec81bc5ab",
+  "ja": "X長押しでスキップ",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g2#L41",
+  "src": "610715ed00",
+  "ja": "Y長押しでスキップ",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g2#L43",
+  "src": "60e65a2fef",
+  "ja": "第一幕",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g2#L44",
+  "src": "1845fbbca2",
+  "ja": "第二幕",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g2#L45",
+  "src": "0cba43522c",
+  "ja": "第三幕",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g2#L46",
+  "src": "224af3ed2b",
+  "ja": "第四幕",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g2#L47",
+  "src": "c5b384b563",
+  "ja": "第五幕",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g2#L50",
+  "src": "8ae1c34bd3",
+  "ja": "左",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g2#L51",
+  "src": "954daa8b00",
+  "ja": "右",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g2#L52",
+  "src": "2038bdec92",
+  "ja": "上",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g2#L53",
+  "src": "bf93e5ce8b",
+  "ja": "下",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g2#L54",
+  "src": "2b9eceb7a8",
+  "ja": "Enter",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g2#L55",
+  "src": "6d8c9b124d",
+  "ja": "Space",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g2#L59",
+  "src": "bee75ca77f",
+  "ja": "操作設定",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g2#L60",
+  "src": "78baebfcb4",
+  "ja": "攻撃",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g2#L61",
+  "src": "a98de5eb3b",
+  "ja": "フォーム選択 上",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g2#L62",
+  "src": "4545332fa2",
+  "ja": "フォーム選択 右",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g2#L63",
+  "src": "98b90214e8",
+  "ja": "フォーム選択 下",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g2#L64",
+  "src": "a4a8ae83a0",
+  "ja": "フォーム選択 左",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g2#L65",
+  "src": "e60a5d139f",
+  "ja": "その場にとどまる",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g2#L66",
+  "src": "b4141ae45b",
+  "ja": "設定に戻る",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g2#L67",
+  "src": "b646fdbae3",
+  "ja": "左スティック",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g2#L68",
+  "src": "6dcd4ce23d",
+  "ja": "A",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g2#L69",
+  "src": "23eb4d3f41",
+  "ja": "Y",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g2#L70",
+  "src": "88581706e6",
+  "ja": "右スティック",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g2#L71",
+  "src": "2d080a77df",
+  "ja": "LB / L1",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g2#L72",
+  "src": "2d080a77df",
+  "ja": "LB / L1",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g2#L75",
+  "src": "c7dfb6f1d9",
+  "ja": "ポーズ",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g2#L76",
+  "src": "2e02623966",
+  "ja": "続ける",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g2#L77",
+  "src": "006edb1d7e",
+  "ja": "最後の祠に戻る",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g2#L78",
+  "src": "5be24c5748",
+  "ja": "ムービーをスキップ",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g2#L79",
+  "src": "6bf5da9c08",
+  "ja": "設定",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g2#L80",
+  "src": "ace84fc92b",
+  "ja": "メインメニューに戻る",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g2#L81",
+  "src": "b52b36b726",
+  "ja": "戻る",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g2#L82",
+  "src": "222353f1f1",
+  "ja": "画面サイズ",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g2#L83",
+  "src": "3d6052382b",
+  "ja": "音楽の音量",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g2#L84",
+  "src": "0b420198da",
+  "ja": "効果音の音量",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g2#L85",
+  "src": "3482392bfc",
+  "ja": "メインメニューに戻る",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g2#L86",
+  "src": "bee75ca77f",
+  "ja": "操作設定",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g2#L87",
+  "src": "c492bbf4bc",
+  "ja": "セーブを消去",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g2#L88",
+  "src": "8c85835bbc",
+  "ja": "セーブを消去しました",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g2#L90",
+  "src": "02d59877b8",
+  "ja": "旅を始める",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g2#L91",
+  "src": "5a7a944f40",
+  "ja": "旅を続ける",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g2#L92",
+  "src": "efb16d0df2",
+  "ja": "ゲームを終了",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g2#L93",
+  "src": "573dd2c2ed",
+  "ja": "マウス",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g2#L94",
+  "src": "4a247a5d42",
+  "ja": "左クリック",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g2#L95",
+  "src": "9c9a5c6a95",
+  "ja": "右クリック",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g2#L98",
+  "src": "085b266cf8",
+  "ja": "妖精フォーム",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g2#L99",
+  "src": "f3142d8270",
+  "ja": "蜘蛛フォーム",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g2#L100",
+  "src": "e31f45be6b",
+  "ja": "石フォーム",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g2#L101",
+  "src": "569e810bb0",
+  "ja": "モグラフォーム",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g2#L102",
+  "src": "2e7b9258e2",
+  "ja": "メデューサフォーム",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g2#L103",
+  "src": "e53e1a48f5",
+  "ja": "幽霊フォーム",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g2#L104",
+  "src": "c544210c1c",
+  "ja": "ワシフォーム",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g2#L105",
+  "src": "a523c481fa",
+  "ja": "人間フォーム",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g2#L108",
+  "src": "0ab9400bab",
+  "ja": "鍵を手に入れた",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g2#L109",
+  "src": "3cd0fc6b70",
+  "ja": "強化を手に入れた！",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g2#L110",
+  "src": "f56c5cc812",
+  "ja": "マスターキーを手に入れた",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g2#L111",
+  "src": "b970b5f588",
+  "ja": "地図を受け取った",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g2#L114",
+  "src": "6312524791",
+  "ja": "LT長押しで地図を表示",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g2#L118",
+  "src": "23a4fbbd5e",
+  "ja": "L2長押しで地図を表示",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g2#L122",
+  "src": "19ad1e57b8",
+  "ja": "ZL長押しで地図を表示",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g2#L124",
+  "src": "559ba0c558",
+  "ja": "この地域の地図はありません",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g2#L127",
+  "src": "3bd3283228",
+  "ja": "長押し",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g2#L128",
+  "src": "ea683ad616",
+  "ja": "押す",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g2#L129",
+  "src": "d41f56cea1",
+  "ja": "離す",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g2#L130",
+  "src": "76cdb95072",
+  "ja": "移動",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g2#L134",
+  "src": "c598daeba0",
+  "ja": "でフォームを選ぶ",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g2#L136",
+  "src": "c6e613ea21",
+  "ja": "妖精に変身",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g2#L137",
+  "src": "3b337045c6",
+  "ja": "空中で動きを操る",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g2#L138",
+  "src": "2846111179",
+  "ja": "剣を呼び戻す",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g2#L140",
+  "src": "269fc2aed2",
+  "ja": "その場にとどまる",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g2#L141",
+  "src": "79c091190b",
+  "ja": "糸の狙いを定める",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g2#L142",
+  "src": "9ca59346ef",
+  "ja": "糸を撃つ／登る",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g2#L144",
+  "src": "cf4f1fe5d0",
+  "ja": "狙う",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g2#L145",
+  "src": "d9eb85b26e",
+  "ja": "叩きつける",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g2#L147",
+  "src": "0630bdb4dc",
+  "ja": "地面の方向へ押す",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g2#L148",
+  "src": "294caf4182",
+  "ja": "掘る",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g2#L149",
+  "src": "2818dd33a5",
+  "ja": "端に向かって押す",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g2#L150",
+  "src": "09e2ac1430",
+  "ja": "地面から出る",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g2#L152",
+  "src": "0c5cca5f68",
+  "ja": "生き物を石に変える",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g2#L154",
+  "src": "bb4415bd8b",
+  "ja": "時を止める",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g2#L155",
+  "src": "cf4f1fe5d0",
+  "ja": "狙う",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g2#L156",
+  "src": "24942523bd",
+  "ja": "ダッシュ",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g2#L158",
+  "src": "cf4f1fe5d0",
+  "ja": "狙う",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g2#L159",
+  "src": "78baebfcb4",
+  "ja": "攻撃",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g2#L160",
+  "src": "3b337045c6",
+  "ja": "空中で動きを操る",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g2#L163",
+  "src": "602b26d9ea",
+  "ja": "ニューゲーム",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g2#L164",
+  "src": "f6fdbe48dc",
+  "ja": "削除",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g2#L165",
+  "src": "d219c68101",
+  "ja": "場所",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g2#L166",
+  "src": "92d6438809",
+  "ja": "プレイ時間",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g2#L167",
+  "src": "5c39e78047",
+  "ja": "周回",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g2#L168",
+  "src": "0a44f859d7",
+  "ja": "その場にとどまる",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g2#L169",
+  "src": "5cdeaf4d1a",
+  "ja": "地図を見る",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g2#L170",
+  "src": "59a258a0ac",
+  "ja": "言語設定",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g2#L171",
+  "src": "daea52c954",
+  "ja": "言語を選択",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g2#L172",
+  "src": "605c8bf90b",
+  "ja": "音声設定",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g2#L173",
+  "src": "1aa500dcba",
+  "ja": "コントローラー設定",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g2#L174",
+  "src": "7871b34dda",
+  "ja": "初期設定に戻す",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g2#L175",
+  "src": "7a1056be99",
+  "ja": "操作設定",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g2#L176",
+  "src": "f4206b7140",
+  "ja": "キー割り当ての変更",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g2#L177",
+  "src": "b52b36b726",
+  "ja": "戻る",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g2#L178",
+  "src": "9f0e48c47b",
+  "ja": "新しいフォームを解放",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g2#L179",
+  "src": "83814fce04",
+  "ja": "セーブデータを選択",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g3#L0",
+  "src": "94c5371e48",
+  "ja": "販売中",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g3#L1",
+  "src": "7dc68d3995",
+  "ja": "値段: ",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g3#L2",
+  "src": "1af44e0b48",
+  "ja": " ダイヤ",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g3#L7",
+  "src": "1cac4b432e",
+  "ja": "Aで購入",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g3#L11",
+  "src": "352b5af340",
+  "ja": "Xで購入",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g3#L15",
+  "src": "4d1133cb00",
+  "ja": "Bで購入",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g3#L20",
+  "src": "da6fcdf0d7",
+  "ja": "クリックで購入",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g3#L26",
+  "src": "09aede88a0",
+  "ja": "Bで閉じる",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g3#L30",
+  "src": "32d4a24ffd",
+  "ja": "○で閉じる",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g3#L34",
+  "src": "8c7b092232",
+  "ja": "Aで閉じる",
+  "manual": true
+ },
+ {
+  "id": "gml_Object_obj_dialogueArray_Create_0#g3#L39",
+  "src": "a3baf266e3",
+  "ja": "Escで閉じる",
+  "manual": true
+ },
+ {
+  "id": "gml_RoomCC_levelTest01_8_Create#g0#L0",
+  "src": "ff43be4988",
+  "ja": "あの教団の連中が、この辺りをうろついているのを見なかったか？",
+  "manual": true
+ },
+ {
+  "id": "gml_RoomCC_levelTest01_8_Create#g0#L1",
+  "src": "9a74c8fbe3",
+  "ja": "野生動物がすっかり野生化してしまった！"
+ },
+ {
+  "id": "gml_RoomCC_levelTest01_8_Create#g0#L2",
+  "src": "8fc99f34b9",
+  "ja": "彼らをかろうじて食い止めているのが精一杯だ。"
+ },
+ {
+  "id": "gml_RoomCC_levelTest01_8_Create#g0#L3",
+  "src": "ad3db5207b",
+  "ja": "全部あのいかれた教団の連中のせいだ。",
+  "manual": true
+ },
+ {
+  "id": "gml_RoomCC_levelTest01_8_Create#g0#L4",
+  "src": "4c6cf6191a",
+  "ja": "間違いない！"
+ },
+ {
+  "id": "gml_RoomCC_levelTest01_8_Create#g0#L13",
+  "src": "0154edd144",
+  "ja": "怒ったナマケモノに気を付けろ。"
+ },
+ {
+  "id": "gml_RoomCC_levelTest01_8_Create#g0#L26",
+  "src": "a1c289fc90",
+  "ja": "あのナマケモノはあなたが思っているよりも速い！"
+ },
+ {
+  "id": "gml_RoomCC_levelTest01_8_Create#g0#L39",
+  "src": "4b054abde8",
+  "ja": "教団の連中を見かけたら、知らせてください。",
+  "manual": true
+ },
+ {
+  "id": "gml_RoomCC_levelTest01_8_Create#g0#L52",
+  "src": "c08c3c167e",
+  "ja": "昔はもっと楽だったんだけどな"
+ },
+ {
+  "id": "gml_RoomCC_levelTest01_8_Create#g0#L53",
+  "src": "ece77a5c4c",
+  "ja": "あの教団の連中が騒ぎを起こす前はな！",
+  "manual": true
+ },
+ {
+  "id": "grave#0",
+  "src": "201ca4fa7c",
+  "ja": "世界への贈り物。",
+  "manual": true
+ },
+ {
+  "id": "grave#1",
+  "src": "5e1700ce38",
+  "ja": "決して忘れない。",
+  "manual": true
+ },
+ {
+  "id": "grave#2",
+  "src": "48556b14a1",
+  "ja": "民と共に生きた人。",
+  "manual": true
+ },
+ {
+  "id": "grave#3",
+  "src": "f0cbfce5c7",
+  "ja": "無情にも奪われた。",
+  "manual": true
+ },
+ {
+  "id": "grave#4",
+  "src": "9bf2ef6fe3",
+  "ja": "もっとあなたを知りたかった。",
+  "manual": true
+ },
+ {
+  "id": "grave#5",
+  "src": "e7bad88d0d",
+  "ja": "あなたを惜しむ。",
+  "manual": true
+ },
+ {
+  "id": "grave#6",
+  "src": "a029c95496",
+  "ja": "あなたと過ごせて幸せだった。",
+  "manual": true
+ },
+ {
+  "id": "grave#7",
+  "src": "6a8801353d",
+  "ja": "その名は歴史に懐かしく残る。",
+  "manual": true
+ },
+ {
+  "id": "grave#8",
+  "src": "5653c67a2a",
+  "ja": "それでも心は歩み続ける。",
+  "manual": true
+ },
+ {
+  "id": "grave#9",
+  "src": "514786dbca",
+  "ja": "これは終わりではない。",
+  "manual": true
+ },
+ {
+  "id": "grave#10",
+  "src": "3440e38b85",
+  "ja": "二人分の人生を生きた。",
+  "manual": true
+ },
+ {
+  "id": "grave#11",
+  "src": "4e6d808a16",
+  "ja": "すべてはあなたが残したままに。",
+  "manual": true
+ },
+ {
+  "id": "grave#12",
+  "src": "2797d63cda",
+  "ja": "安らぎがありますように。",
+  "manual": true
+ },
+ {
+  "id": "grave#13",
+  "src": "7a56254f6a",
+  "ja": "永遠を楽しんで。",
+  "manual": true
+ },
+ {
+  "id": "grave#14",
+  "src": "6f6fe0690b",
+  "ja": "『Overcooked』では危険な相棒だった。",
+  "manual": true
+ },
+ {
+  "id": "grave#15",
+  "src": "280cc49c62",
+  "ja": "より良い世界を信じていた。",
+  "manual": true
+ },
+ {
+  "id": "grave#16",
+  "src": "a9340e1a42",
+  "ja": "さすらいの魂、ここに眠る。",
+  "manual": true
+ },
+ {
+  "id": "grave#17",
+  "src": "be9cf4bb41",
+  "ja": "その生涯は冒険だった。",
+  "manual": true
+ },
+ {
+  "id": "grave#18",
+  "src": "e6789f713c",
+  "ja": "最後のページが書き終えられた。",
+  "manual": true
+ },
+ {
+  "id": "grave#19",
+  "src": "01e58689a1",
+  "ja": "その姿もよく似合っている。",
+  "manual": true
+ },
+ {
+  "id": "grave#20",
+  "src": "1a5595788b",
+  "ja": "かつては地上に、今は地下に。",
+  "manual": true
+ },
+ {
+  "id": "grave#21",
+  "src": "70e01abd96",
+  "ja": "最後のろうそくが消えた。",
+  "manual": true
+ },
+ {
+  "id": "grave#22",
+  "src": "366bb7604c",
+  "ja": "永遠に、私の岩。私の島。",
+  "manual": true
+ },
+ {
+  "id": "grave#23",
+  "src": "f242918f14",
+  "ja": "あまりにも早く逝ってしまった。",
+  "manual": true
+ },
+ {
+  "id": "grave#24",
+  "src": "3e439061b9",
+  "ja": "世界はその喪失を思い知るだろう。",
+  "manual": true
+ },
+ {
+  "id": "grave#25",
+  "src": "d30bb59b03",
+  "ja": "あなたの夜が来た。",
+  "manual": true
+ },
+ {
+  "id": "grave#26",
+  "src": "4dbf504c2c",
+  "ja": "目覚めの世界から連れ去られた。",
+  "manual": true
+ },
+ {
+  "id": "grave#27",
+  "src": "ec0d45ee8f",
+  "ja": "ようやく安らかに。",
+  "manual": true
+ },
+ {
+  "id": "grave#28",
+  "src": "7ae4870403",
+  "ja": "いつかまた共に歌おう。",
+  "manual": true
+ },
+ {
+  "id": "grave#29",
+  "src": "f671bb3bbd",
+  "ja": "その魂に値はつけられない。",
+  "manual": true
+ },
+ {
+  "id": "grave#30",
+  "src": "4c7f679801",
+  "ja": "その心は波の下に眠る。",
+  "manual": true
+ },
+ {
+  "id": "grave#31",
+  "src": "0bcf4aa638",
+  "ja": "あなたがいて地上はより良かった。",
+  "manual": true
+ },
+ {
+  "id": "grave#32",
+  "src": "e60edb1b0c",
+  "ja": "その物語が語り継がれますように。",
+  "manual": true
+ },
+ {
+  "id": "grave#33",
+  "src": "f1caaa0ba6",
+  "ja": "終わりなき私たちの愛。",
+  "manual": true
+ },
+ {
+  "id": "grave#34",
+  "src": "bc7024d58f",
+  "ja": "最高の時はこれからだったのに。",
+  "manual": true
+ },
+ {
+  "id": "grave#35",
+  "src": "0b6a75ec08",
+  "ja": "その歌はこだまの中に残る。",
+  "manual": true
+ },
+ {
+  "id": "grave#36",
+  "src": "103fbd6308",
+  "ja": "去りても忘れられず。",
+  "manual": true
+ },
+ {
+  "id": "grave#37",
+  "src": "1e1900ff8b",
+  "ja": "未来は待ってくれなかった。",
+  "manual": true
+ },
+ {
+  "id": "grave#38",
+  "src": "9c37d8d0ff",
+  "ja": "土の下ではあなたが王だ。",
+  "manual": true
+ }
+]
